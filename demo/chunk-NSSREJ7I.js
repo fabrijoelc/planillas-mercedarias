@@ -1,0 +1,1 @@
+var r="ADMIN_PLANILLAS",a="CONSULTA",i={[r]:"Administradora",[a]:"Consulta"},n=["/personal","/vacaciones","/faltas-tardanzas","/feriados","/permisos","/licencias","/mi-perfil"],e="/personal/activos";function c(o){let t=o.split("?")[0].split("#")[0];return n.some(s=>t===s||t.startsWith(`${s}/`))}export{r as a,a as b,i as c,e as d,c as e};

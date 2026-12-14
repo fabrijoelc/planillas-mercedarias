@@ -1,0 +1,6113 @@
+{
+ "sesion": {
+  "token": "eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0=.eyJzdWIiOiJjb250YWRvcmEuZGVtb0BlamVtcGxvLmludmFsaWQiLCJkZW1vIjp0cnVlLCJleHAiOjQxMDI0NDQ4MDB9.demo",
+  "email": "contadora.demo@ejemplo.invalid",
+  "nombre": "CONTADORA",
+  "apellido": "DEMO",
+  "roles": [
+   "ROLE_ADMIN"
+  ],
+  "id": 9001,
+  "avatar": null,
+  "compania": "Congregación Mercedarias",
+  "tituloProfesional": "Contabilidad",
+  "zonaHoraria": "America/Lima",
+  "empresas": [
+   {
+    "id": 1,
+    "codigo": "CONGREGACION",
+    "ruc": "20000000001",
+    "razonSocial": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+    "nombreComercial": "Congregación Mercedarias Misioneras",
+    "direccionFiscal": null,
+    "sedes": [
+     {
+      "id": 1,
+      "codigo": "LIMA",
+      "nombre": "Lima - Barrios Altos",
+      "direccion": null,
+      "distrito": null,
+      "provincia": null,
+      "departamento": null
+     },
+     {
+      "id": 2,
+      "codigo": "CUSCO",
+      "nombre": "Cusco",
+      "direccion": null,
+      "distrito": null,
+      "provincia": null,
+      "departamento": null
+     }
+    ],
+    "rol": "ADMIN_PLANILLAS",
+    "predeterminada": true,
+    "operativa": true
+   }
+  ],
+  "empresaActivaId": 1,
+  "empresaActivaCodigo": "CONGREGACION",
+  "empresaActivaNombre": "Congregación Mercedarias Misioneras",
+  "requiereSeleccionEmpresa": false
+ },
+ "respuestas": {
+  "GET /api/notificaciones": [],
+  "GET /api/dashboard/anios": [
+   "2026"
+  ],
+  "GET /api/periodo?page=0&size=200": {
+   "content": [
+    {
+     "periodo": "12/2026",
+     "norden": 2,
+     "estado": "",
+     "nombrepc": "CONTABILIDAD",
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "fechaalta": "2026-12-13",
+     "situacionplactivo": 0,
+     "situacionplapen": 0
+    },
+    {
+     "periodo": "11/2026",
+     "norden": 1,
+     "estado": "Ok",
+     "nombrepc": "PRUEBA",
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "fechaalta": "2026-12-13",
+     "situacionplactivo": 0,
+     "situacionplapen": 0
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 200,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 2,
+   "totalPages": 1,
+   "last": true,
+   "size": 200,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 2,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/dashboard?anio=2026&sede=LIMA": {
+   "anio": "2026",
+   "totalActivos": 5,
+   "condiciones": [
+    {
+     "condicion": "PERSONAL SEDE PRINCIPAL",
+     "total": 5,
+     "porcentaje": 100.0
+    }
+   ],
+   "meses": [
+    {
+     "periodo": "11/2026",
+     "etiqueta": "Nov 2026",
+     "total": 5
+    },
+    {
+     "periodo": "12/2026",
+     "etiqueta": "Dic 2026",
+     "total": 10
+    }
+   ]
+  },
+  "GET /api/personal/estados": [
+   {
+    "status": "1",
+    "det_stat": "ACTIVO"
+   },
+   {
+    "status": "2",
+    "det_stat": "LICENCIA DEMO"
+   },
+   {
+    "status": "3",
+    "det_stat": "REINGRESO DEMO"
+   },
+   {
+    "status": "4",
+    "det_stat": "PERMISO DEMO"
+   },
+   {
+    "status": "5",
+    "det_stat": "BAJA"
+   }
+  ],
+  "GET /api/personal/contadores?sede=LIMA": {
+   "activos": 5,
+   "inactivos": 1
+  },
+  "GET /api/personal?page=0&sede=LIMA&size=9&vista=activo": {
+   "content": [
+    {
+     "codigo": 900001,
+     "docidentidad": "90000001",
+     "apater": "APELLIDOA",
+     "amater": "APELLIDOB",
+     "nombres": "TRABAJADORA UNO",
+     "estado": "ACTIVO",
+     "fechaingreso": "2015-03-03",
+     "fechacese": "1900-01-01"
+    },
+    {
+     "codigo": 900002,
+     "docidentidad": "90000002",
+     "apater": "APELLIDOC",
+     "amater": "APELLIDOD",
+     "nombres": "TRABAJADOR DOS",
+     "estado": "ACTIVO",
+     "fechaingreso": "2018-01-15",
+     "fechacese": "1900-01-01"
+    },
+    {
+     "codigo": 900004,
+     "docidentidad": "90000004",
+     "apater": "APELLIDOG",
+     "amater": "APELLIDOH",
+     "nombres": "TRABAJADORA CUATRO",
+     "estado": "ACTIVO",
+     "fechaingreso": "1998-04-01",
+     "fechacese": "1900-01-01"
+    },
+    {
+     "codigo": 900005,
+     "docidentidad": "90000005",
+     "apater": "APELLIDOI",
+     "amater": "APELLIDOJ",
+     "nombres": "TRABAJADOR CINCO",
+     "estado": "ACTIVO",
+     "fechaingreso": "2010-02-01",
+     "fechacese": "1900-01-01"
+    },
+    {
+     "codigo": 900006,
+     "docidentidad": "90000006",
+     "apater": "APELLIDOK",
+     "amater": "APELLIDOL",
+     "nombres": "TRABAJADORA SEIS",
+     "estado": "ACTIVO",
+     "fechaingreso": "2021-08-16",
+     "fechacese": "1900-01-01"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/personal?page=0&sede=LIMA&size=9&vista=inactivo": {
+   "content": [
+    {
+     "codigo": 900007,
+     "docidentidad": "90000007",
+     "apater": "APELLIDOM",
+     "amater": "APELLIDON",
+     "nombres": "TRABAJADOR SIETE",
+     "estado": "BAJA",
+     "fechaingreso": "2016-05-02",
+     "fechacese": "2024-12-31"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/personal/catalogos": {
+   "tipodocumentos": [
+    {
+     "tipodocumento": 1,
+     "nomtipodocumento": "DOCUMENTO DEMO",
+     "abrevia": "DOC"
+    }
+   ],
+   "ttescas": [
+    {
+     "categoria": 1,
+     "deta_com": "CATEGORIA DEMO",
+     "detalle2": null
+    }
+   ],
+   "vias": [
+    {
+     "codvia": "01",
+     "descripciovia": "VIA DEMO"
+    }
+   ],
+   "zonas": [
+    {
+     "codzona": "01",
+     "descripciozona": "ZONA DEMO"
+    }
+   ],
+   "departamentos": [
+    {
+     "coddpto": "01",
+     "nomdpto": "DEPARTAMENTO DEMO"
+    }
+   ],
+   "regimenlaborals": [
+    {
+     "codregimen": 1,
+     "nomregimen": "SIN REGIMEN PENSIONARIO",
+     "abrev": null,
+     "por001": 0.0,
+     "por002": 0.0,
+     "por003": 0.0,
+     "por004": 0.0,
+     "por005": 0.0
+    },
+    {
+     "codregimen": 2,
+     "nomregimen": "SNP - ONP",
+     "abrev": null,
+     "por001": 13.0,
+     "por002": 0.0,
+     "por003": 0.0,
+     "por004": 0.0,
+     "por005": 0.0
+    },
+    {
+     "codregimen": 21,
+     "nomregimen": "AFP DEMO UNO",
+     "abrev": null,
+     "por001": 10.0,
+     "por002": 1.5,
+     "por003": 1.6,
+     "por004": 1.25,
+     "por005": 0.0
+    },
+    {
+     "codregimen": 23,
+     "nomregimen": "AFP DEMO DOS",
+     "abrev": null,
+     "por001": 10.0,
+     "por002": 1.5,
+     "por003": 1.55,
+     "por004": 1.2,
+     "por005": 0.0
+    },
+    {
+     "codregimen": 24,
+     "nomregimen": "AFP DEMO TRES",
+     "abrev": null,
+     "por001": 10.0,
+     "por002": 1.5,
+     "por003": 1.45,
+     "por004": 1.15,
+     "por005": 0.0
+    },
+    {
+     "codregimen": 25,
+     "nomregimen": "AFP DEMO CUATRO",
+     "abrev": null,
+     "por001": 10.0,
+     "por002": 1.5,
+     "por003": 1.4,
+     "por004": 1.1,
+     "por005": 0.0
+    }
+   ],
+   "nemonicos": [
+    {
+     "codnemo": "0",
+     "nombre": "SIN NEMONICO"
+    },
+    {
+     "codnemo": "0000",
+     "nombre": "NEMONICO DEMO"
+    }
+   ],
+   "clasgastos": [
+    {
+     "cod_gast": "G01",
+     "detalle_g": "GASTO DEMO PLANILLA"
+    }
+   ],
+   "dptos": [
+    {
+     "coddpto": "0000",
+     "nom_dpto": "SIN AREA ASIGNADA",
+     "cod_fac": "00"
+    },
+    {
+     "coddpto": "01",
+     "nom_dpto": "AREA DEMO UNO",
+     "cod_fac": "01"
+    },
+    {
+     "coddpto": "02",
+     "nom_dpto": "AREA DEMO DOS",
+     "cod_fac": "02"
+    }
+   ],
+   "ttestas": [
+    {
+     "status": "1",
+     "det_stat": "ACTIVO"
+    },
+    {
+     "status": "2",
+     "det_stat": "LICENCIA DEMO"
+    },
+    {
+     "status": "3",
+     "det_stat": "REINGRESO DEMO"
+    },
+    {
+     "status": "4",
+     "det_stat": "PERMISO DEMO"
+    },
+    {
+     "status": "5",
+     "det_stat": "BAJA"
+    }
+   ],
+   "condicions": [
+    {
+     "condicionempleado": 0,
+     "abreviado_cond": "SIN",
+     "detalleempleado": "SIN CONDICION ASIGNADA",
+     "actipensio": 0
+    },
+    {
+     "condicionempleado": 1,
+     "abreviado_cond": "LIMA",
+     "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+     "actipensio": 1
+    },
+    {
+     "condicionempleado": 8,
+     "abreviado_cond": "CUSCO",
+     "detalleempleado": "PERSONAL SEDE CUSCO",
+     "actipensio": 1
+    }
+   ],
+   "ttpens": [
+    {
+     "cod_tpe": "00",
+     "nom_tpe": "SIN ASIGNAR"
+    },
+    {
+     "cod_tpe": "01",
+     "nom_tpe": "SPP"
+    },
+    {
+     "cod_tpe": "02",
+     "nom_tpe": "SNP"
+    },
+    {
+     "cod_tpe": "03",
+     "nom_tpe": "SIN SISTEMA PENSIONARIO"
+    }
+   ],
+   "bancos": [
+    {
+     "idbanco": 1,
+     "nombre": "BANCO DEMO"
+    },
+    {
+     "idbanco": 2,
+     "nombre": "OTRO BANCO DEMO"
+    }
+   ],
+   "ecivils": [
+    {
+     "codecivil": 1,
+     "nomecivil": "SOLTERO DEMO"
+    },
+    {
+     "codecivil": 2,
+     "nomecivil": "CASADO DEMO"
+    }
+   ]
+  },
+  "GET /api/personal/900001": {
+   "codigo": 900001,
+   "docidentidad": "90000001",
+   "apater": "APELLIDOA",
+   "amater": "APELLIDOB",
+   "nombres": "TRABAJADORA UNO",
+   "celular": "900000001",
+   "direccion": "DIRECCION DEMO 100",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "uno.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2015-03-03",
+   "fec_ingres": "2015-03-03",
+   "fechacreacion": null,
+   "fechanac": "1985-03-10",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 2,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008041",
+   "cuentacts": "19135436008041",
+   "cts": 1,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO UNO",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 21,
+    "nomregimen": "AFP DEMO UNO",
+    "abrev": null,
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.6,
+    "por004": 1.25,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "01",
+    "nom_tpe": "SPP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 1,
+    "nombre": "BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/provincias?departamento=01": [
+   {
+    "codprov": "0101",
+    "descripcio": "PROVINCIA DEMO"
+   }
+  ],
+  "GET /api/personal/distritos?provincia=0101": [
+   {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO"
+   }
+  ],
+  "GET /api/personal/900001/movimientos": [],
+  "GET /api/personal/900002": {
+   "codigo": 900002,
+   "docidentidad": "90000002",
+   "apater": "APELLIDOC",
+   "amater": "APELLIDOD",
+   "nombres": "TRABAJADOR DOS",
+   "celular": "900000002",
+   "direccion": "DIRECCION DEMO 101",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "dos.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2018-01-15",
+   "fec_ingres": "2018-01-15",
+   "fechacreacion": null,
+   "fechanac": "1990-07-21",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 1,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008042",
+   "cuentacts": null,
+   "cts": 0,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO DOS",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 2,
+    "nomregimen": "SNP - ONP",
+    "abrev": null,
+    "por001": 13.0,
+    "por002": 0.0,
+    "por003": 0.0,
+    "por004": 0.0,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "02",
+    "nom_tpe": "SNP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 1,
+    "nombre": "BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900002/movimientos": [],
+  "GET /api/personal/900003": {
+   "codigo": 900003,
+   "docidentidad": "90000003",
+   "apater": "APELLIDOE",
+   "amater": "APELLIDOF",
+   "nombres": "TRABAJADORA TRES",
+   "celular": "900000003",
+   "direccion": "DIRECCION DEMO 102",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "tres.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2012-06-01",
+   "fec_ingres": "2012-06-01",
+   "fechacreacion": null,
+   "fechanac": "1979-11-02",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 2,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008043",
+   "cuentacts": null,
+   "cts": 0,
+   "tipobanco": 4,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO TRES",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 0,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 23,
+    "nomregimen": "AFP DEMO DOS",
+    "abrev": null,
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.55,
+    "por004": 1.2,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "02",
+    "nom_dpto": "AREA DEMO DOS",
+    "cod_fac": "02",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 8,
+    "abreviado_cond": "CUSCO",
+    "detalleempleado": "PERSONAL SEDE CUSCO",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "01",
+    "nom_tpe": "SPP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 2,
+    "nombre": "OTRO BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900003/movimientos": [],
+  "GET /api/personal/900004": {
+   "codigo": 900004,
+   "docidentidad": "90000004",
+   "apater": "APELLIDOG",
+   "amater": "APELLIDOH",
+   "nombres": "TRABAJADORA CUATRO",
+   "celular": "900000004",
+   "direccion": "DIRECCION DEMO 103",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "cuatro.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "1998-04-01",
+   "fec_ingres": "1998-04-01",
+   "fechacreacion": null,
+   "fechanac": "1948-05-12",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 2,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008044",
+   "cuentacts": null,
+   "cts": 0,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO CUATRO",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 24,
+    "nomregimen": "AFP DEMO TRES",
+    "abrev": null,
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.45,
+    "por004": 1.15,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "01",
+    "nom_tpe": "SPP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 1,
+    "nombre": "BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900004/movimientos": [],
+  "GET /api/personal/900005": {
+   "codigo": 900005,
+   "docidentidad": "90000005",
+   "apater": "APELLIDOI",
+   "amater": "APELLIDOJ",
+   "nombres": "TRABAJADOR CINCO",
+   "celular": "900000005",
+   "direccion": "DIRECCION DEMO 104",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "cinco.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2010-02-01",
+   "fec_ingres": "2010-02-01",
+   "fechacreacion": null,
+   "fechanac": "1982-09-30",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 1,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008045",
+   "cuentacts": "19135436008045",
+   "cts": 1,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO CINCO",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 2,
+    "nomecivil": "CASADO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 25,
+    "nomregimen": "AFP DEMO CUATRO",
+    "abrev": null,
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.4,
+    "por004": 1.1,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "01",
+    "nom_tpe": "SPP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 1,
+    "nombre": "BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900005/movimientos": [],
+  "GET /api/personal/900006": {
+   "codigo": 900006,
+   "docidentidad": "90000006",
+   "apater": "APELLIDOK",
+   "amater": "APELLIDOL",
+   "nombres": "TRABAJADORA SEIS",
+   "celular": "900000006",
+   "direccion": "DIRECCION DEMO 105",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "seis.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2021-08-16",
+   "fec_ingres": "2021-08-16",
+   "fechacreacion": null,
+   "fechanac": "1995-12-05",
+   "fechacese": "1900-01-01",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 2,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "",
+   "cuentacts": "",
+   "cts": 0,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO SEIS",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 1,
+    "nomregimen": "SIN REGIMEN PENSIONARIO",
+    "abrev": null,
+    "por001": 0.0,
+    "por002": 0.0,
+    "por003": 0.0,
+    "por004": 0.0,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "1",
+    "det_stat": "ACTIVO",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "03",
+    "nom_tpe": "SIN SISTEMA PENSIONARIO",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": null,
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900006/movimientos": [],
+  "GET /api/personal/900007": {
+   "codigo": 900007,
+   "docidentidad": "90000007",
+   "apater": "APELLIDOM",
+   "amater": "APELLIDON",
+   "nombres": "TRABAJADOR SIETE",
+   "celular": "900000007",
+   "direccion": "DIRECCION DEMO 106",
+   "fono1": null,
+   "emailInstitucional": "",
+   "email1": "siete.demo@ejemplo.invalid",
+   "fecingestado": null,
+   "fecinginstitu": "2016-05-02",
+   "fec_ingres": "2016-05-02",
+   "fechacreacion": null,
+   "fechanac": "1988-04-04",
+   "fechacese": "2024-12-31",
+   "nvia": "VIA DEMO",
+   "interior": "-",
+   "sexo": 1,
+   "s5_c10": null,
+   "segurosocial": "00000000000",
+   "s5_c09": null,
+   "numctacredito": "19135436008047",
+   "cuentacts": null,
+   "cts": 0,
+   "tipobanco": 2,
+   "tipomoneda": 1,
+   "cargopap": null,
+   "cargoppea": "CARGO DEMO SIETE",
+   "cheque": 0,
+   "pensionista": 0,
+   "afilcommixta": 1,
+   "retencionJudicialPct": 0.0,
+   "consregpen": 0,
+   "afecquinta": 1,
+   "horasMes": "0",
+   "afec_inv": 0,
+   "afec_grati": 0,
+   "afec_esco": 0,
+   "afec_fedu": 0,
+   "cafae": 0,
+   "cafae_2012_e": 0,
+   "ecuarta": 0,
+   "ruc": "00000000000",
+   "penscalp": 0,
+   "numcolegiatura": null,
+   "tipodocumento": {
+    "tipodocumento": 1,
+    "nomtipodocumento": "DOCUMENTO DEMO",
+    "abrevia": "DOC",
+    "hibernateLazyInitializer": {}
+   },
+   "civil": {
+    "codecivil": 1,
+    "nomecivil": "SOLTERO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesca": {
+    "categoria": 1,
+    "deta_com": "CATEGORIA DEMO",
+    "detalle2": null,
+    "hibernateLazyInitializer": {}
+   },
+   "via": {
+    "codvia": "01",
+    "descripciovia": "VIA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "zona": {
+    "codzona": "01",
+    "descripciozona": "ZONA DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "distrito": {
+    "codpost": "010101",
+    "nomdistri": "DISTRITO DEMO",
+    "provincia": {
+     "codprov": "0101",
+     "descripcio": "PROVINCIA DEMO",
+     "departamento": {
+      "coddpto": "01",
+      "nomdpto": "DEPARTAMENTO DEMO",
+      "hibernateLazyInitializer": {}
+     },
+     "hibernateLazyInitializer": {}
+    },
+    "hibernateLazyInitializer": {}
+   },
+   "regimenlaboral": {
+    "codregimen": 2,
+    "nomregimen": "SNP - ONP",
+    "abrev": null,
+    "por001": 13.0,
+    "por002": 0.0,
+    "por003": 0.0,
+    "por004": 0.0,
+    "por005": 0.0,
+    "hibernateLazyInitializer": {}
+   },
+   "nemonico": {
+    "codnemo": "0000",
+    "nombre": "NEMONICO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "clasGasto": {
+    "cod_gast": "G01",
+    "detalle_g": "GASTO DEMO PLANILLA",
+    "hibernateLazyInitializer": {}
+   },
+   "ttdpto": {
+    "coddpto": "01",
+    "nom_dpto": "AREA DEMO UNO",
+    "cod_fac": "01",
+    "hibernateLazyInitializer": {}
+   },
+   "ttesta": {
+    "status": "5",
+    "det_stat": "BAJA",
+    "hibernateLazyInitializer": {}
+   },
+   "condicion": {
+    "condicionempleado": 1,
+    "abreviado_cond": "LIMA",
+    "detalleempleado": "PERSONAL SEDE PRINCIPAL",
+    "actipensio": 1,
+    "hibernateLazyInitializer": {}
+   },
+   "ttPen": {
+    "cod_tpe": "02",
+    "nom_tpe": "SNP",
+    "hibernateLazyInitializer": {}
+   },
+   "banco": {
+    "idbanco": 1,
+    "nombre": "BANCO DEMO",
+    "hibernateLazyInitializer": {}
+   },
+   "descripzona": "ZONA DEMO",
+   "fono2": null
+  },
+  "GET /api/personal/900007/movimientos": [],
+  "GET /api/sueldos/conceptos": [
+   {
+    "posicion": "001",
+    "cuentan": "6211101",
+    "detallen": "REM. BASICA",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "004",
+    "cuentan": "6211101",
+    "detallen": "HORARIO NOCTURNO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "005",
+    "cuentan": "6211101",
+    "detallen": "DIA FERIADO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0107",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "009",
+    "cuentan": "6211101",
+    "detallen": "D.U. 090-96",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": null,
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "010",
+    "cuentan": "6211101",
+    "detallen": "REMUNERACION AL CARGO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "011",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS 25%",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0105",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "012",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS 35%",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0106",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "015",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "016",
+    "cuentan": "6211102",
+    "detallen": "BONIF.FAMILIAR",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0201",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "017",
+    "cuentan": "6214101",
+    "detallen": "AGUINALDO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0406",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G02",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "018",
+    "cuentan": "6211101",
+    "detallen": "REMUNERACON VACACIONAL",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0118",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "020",
+    "cuentan": "6214102",
+    "detallen": "BON.EXTR",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0312",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G02",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "023",
+    "cuentan": "6214101",
+    "detallen": "GRATIFICACIO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0406",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G02",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "028",
+    "cuentan": "6211101",
+    "detallen": "INCREM 2016 2022",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "029",
+    "cuentan": "6211101",
+    "detallen": "INCREMENTO JUN.2013",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "030",
+    "cuentan": "6211101",
+    "detallen": "INCREMENTO ABR.2016",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "244",
+    "cuentan": "6211101",
+    "detallen": "INCREM.MAR.19",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   }
+  ],
+  "GET /api/sueldos/resumen?sede=LIMA": {
+   "trabajadores": 5,
+   "totalPlanilla": 14126.0,
+   "porActualizar": 5,
+   "sinSueldo": 0
+  },
+  "GET /api/sueldos?page=0&sede=LIMA&size=11": {
+   "content": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "docidentidad": "90000001",
+     "total": 3113.0,
+     "conceptos": 2,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "docidentidad": "90000002",
+     "total": 2000.0,
+     "conceptos": 1,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "docidentidad": "90000004",
+     "total": 1500.0,
+     "conceptos": 1,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "docidentidad": "90000005",
+     "total": 6113.0,
+     "conceptos": 2,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "docidentidad": "90000006",
+     "total": 1400.0,
+     "conceptos": 1,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 11,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 11,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/periodo?page=0&size=9": {
+   "content": [
+    {
+     "periodo": "12/2026",
+     "norden": 2,
+     "estado": "",
+     "nombrepc": "CONTABILIDAD",
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "fechaalta": "2026-12-13",
+     "situacionplactivo": 0,
+     "situacionplapen": 0
+    },
+    {
+     "periodo": "11/2026",
+     "norden": 1,
+     "estado": "Ok",
+     "nombrepc": "PRUEBA",
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "fechaalta": "2026-12-13",
+     "situacionplactivo": 0,
+     "situacionplapen": 0
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 2,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 2,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/periodo/actual": {
+   "periodoBase": "12/2026",
+   "siguientePeriodo": "01/2027"
+  },
+  "GET /api/periodo/estados?periodos=12/2026,11/2026": [
+   {
+    "periodo": "12/2026",
+    "planillas": [
+     {
+      "tipo": "NORMAL",
+      "origen": "SISTEMA",
+      "sedes": [
+       {
+        "sede": "LIMA",
+        "estado": "CALCULADO",
+        "recalcular": false
+       },
+       {
+        "sede": "CUSCO",
+        "estado": "CALCULADO",
+        "recalcular": false
+       }
+      ]
+     },
+     {
+      "tipo": "GRATIFICACION",
+      "origen": "SISTEMA",
+      "sedes": [
+       {
+        "sede": "LIMA",
+        "estado": "REVISADO",
+        "recalcular": false
+       },
+       {
+        "sede": "CUSCO",
+        "estado": "CALCULADO",
+        "recalcular": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": "11/2026",
+    "planillas": [
+     {
+      "tipo": "NORMAL",
+      "origen": "SISTEMA",
+      "sedes": [
+       {
+        "sede": "LIMA",
+        "estado": "CERRADO",
+        "recalcular": false
+       },
+       {
+        "sede": "CUSCO",
+        "estado": "CERRADO",
+        "recalcular": false
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "GET /api/rubros/tipos-pago": [
+   {
+    "tipo_pag": 1,
+    "descripcion": "INGRESOS"
+   },
+   {
+    "tipo_pag": 2,
+    "descripcion": "DESCUENTOS"
+   },
+   {
+    "tipo_pag": 3,
+    "descripcion": "PATRONALES"
+   }
+  ],
+  "GET /api/rubros/resumen": {
+   "total": 30,
+   "ingresos": 17,
+   "descuentos": 12,
+   "patronales": 1
+  },
+  "GET /api/rubros?page=0&size=9": {
+   "content": [
+    {
+     "posicion": "051",
+     "cuentan": "4031101",
+     "detallen": "SEG.SOCIAL",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": null,
+     "afec_djn": 0,
+     "afec_5ta": false,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G04",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 2,
+      "descripcion": "DESCUENTOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "NO"
+    },
+    {
+     "posicion": "009",
+     "cuentan": "6211101",
+     "detallen": "D.U. 090-96",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": null,
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "225",
+     "cuentan": "4191101",
+     "detallen": "RETENCION JUDICIAL",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": null,
+     "afec_djn": 0,
+     "afec_5ta": false,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G05",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 2,
+      "descripcion": "DESCUENTOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "NO"
+    },
+    {
+     "posicion": "001",
+     "cuentan": "6211101",
+     "detallen": "REM. BASICA",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0122",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "004",
+     "cuentan": "6211101",
+     "detallen": "HORARIO NOCTURNO",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0122",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "005",
+     "cuentan": "6211101",
+     "detallen": "DIA FERIADO",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0107",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "010",
+     "cuentan": "6211101",
+     "detallen": "REMUNERACION AL CARGO",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0122",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "011",
+     "cuentan": "6211101",
+     "detallen": "HORAS EXTRAS 25%",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0105",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    },
+    {
+     "posicion": "012",
+     "cuentan": "6211101",
+     "detallen": "HORAS EXTRAS 35%",
+     "deta_en": null,
+     "afec_dsn": 0,
+     "rubsiafa": null,
+     "rubroSunat": "0106",
+     "afec_djn": 0,
+     "afec_5ta": true,
+     "cuenta_pens": 0,
+     "aplicaNombrados": true,
+     "aplicaContratados": true,
+     "aplicaCusco": true,
+     "clas_gsn": "G01",
+     "cuentac": null,
+     "tipo_pag": {
+      "tipo_pag": 1,
+      "descripcion": "INGRESOS",
+      "hibernateLazyInitializer": {}
+     },
+     "getAfec5taTexto": null,
+     "pensionable": "NO",
+     "afec5taTexto": "SI"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 30,
+   "totalPages": 4,
+   "last": false,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 9,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/feriados": [
+   {
+    "id": 1,
+    "mes": 1,
+    "dia": 1,
+    "detalle": "Año Nuevo",
+    "movil": false
+   },
+   {
+    "id": 2,
+    "mes": 5,
+    "dia": 1,
+    "detalle": "Día del Trabajo",
+    "movil": false
+   },
+   {
+    "id": 3,
+    "mes": 6,
+    "dia": 7,
+    "detalle": "Día de la Bandera / Batalla de Arica",
+    "movil": false
+   },
+   {
+    "id": 4,
+    "mes": 6,
+    "dia": 29,
+    "detalle": "San Pedro y San Pablo",
+    "movil": false
+   },
+   {
+    "id": 5,
+    "mes": 7,
+    "dia": 28,
+    "detalle": "Fiestas Patrias (Independencia)",
+    "movil": false
+   },
+   {
+    "id": 6,
+    "mes": 7,
+    "dia": 29,
+    "detalle": "Fiestas Patrias (Gran Parada Militar)",
+    "movil": false
+   },
+   {
+    "id": 7,
+    "mes": 8,
+    "dia": 6,
+    "detalle": "Batalla de Junín",
+    "movil": false
+   },
+   {
+    "id": 8,
+    "mes": 8,
+    "dia": 30,
+    "detalle": "Santa Rosa de Lima",
+    "movil": false
+   },
+   {
+    "id": 9,
+    "mes": 10,
+    "dia": 8,
+    "detalle": "Combate de Angamos",
+    "movil": false
+   },
+   {
+    "id": 10,
+    "mes": 11,
+    "dia": 1,
+    "detalle": "Día de Todos los Santos",
+    "movil": false
+   },
+   {
+    "id": 11,
+    "mes": 12,
+    "dia": 8,
+    "detalle": "Inmaculada Concepción",
+    "movil": false
+   },
+   {
+    "id": 12,
+    "mes": 12,
+    "dia": 9,
+    "detalle": "Batalla de Ayacucho",
+    "movil": false
+   },
+   {
+    "id": 13,
+    "mes": 12,
+    "dia": 25,
+    "detalle": "Navidad",
+    "movil": false
+   },
+   {
+    "id": 14,
+    "mes": null,
+    "dia": null,
+    "detalle": "Jueves Santo",
+    "movil": true
+   },
+   {
+    "id": 15,
+    "mes": null,
+    "dia": null,
+    "detalle": "Viernes Santo",
+    "movil": true
+   }
+  ],
+  "GET /api/catalogos?tipo=P": [],
+  "GET /api/catalogos?tipo=L": [],
+  "GET /api/vacaciones/resumen?sede=LIMA": {
+   "registros": 0,
+   "dias": 0,
+   "trabajadores": 0
+  },
+  "GET /api/vacaciones?page=0&sede=LIMA&size=9": {
+   "content": [],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 0,
+   "totalPages": 0,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 0,
+   "first": true,
+   "empty": true
+  },
+  "GET /api/vacaciones/personal-lista?page=0&sede=LIMA&size=9": {
+   "content": [
+    {
+     "codigo": "900001",
+     "docidentidad": "90000001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO"
+    },
+    {
+     "codigo": "900002",
+     "docidentidad": "90000002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS"
+    },
+    {
+     "codigo": "900004",
+     "docidentidad": "90000004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO"
+    },
+    {
+     "codigo": "900005",
+     "docidentidad": "90000005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO"
+    },
+    {
+     "codigo": "900006",
+     "docidentidad": "90000006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/descansos-medicos/trabajadores?sede=LIMA": [
+   {
+    "codigo": 900001,
+    "nombre": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+    "baja": false
+   },
+   {
+    "codigo": 900002,
+    "nombre": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+    "baja": false
+   },
+   {
+    "codigo": 900004,
+    "nombre": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+    "baja": false
+   },
+   {
+    "codigo": 900005,
+    "nombre": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+    "baja": false
+   },
+   {
+    "codigo": 900006,
+    "nombre": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+    "baja": false
+   },
+   {
+    "codigo": 900007,
+    "nombre": "APELLIDOM APELLIDON TRABAJADOR SIETE",
+    "baja": true
+   }
+  ],
+  "GET /api/descansos-medicos?anio=2026&sede=LIMA": [],
+  "GET /api/cts/preview?periodo=11/2026&sede=LIMA": {
+   "periodo": "11/2026",
+   "semestre": "Mayo 2026 - Octubre 2026",
+   "fechaInicio": "2026-05-01",
+   "fechaFin": "2026-10-31",
+   "fechaDeposito": "2026-11-15",
+   "guardado": false,
+   "trabajadores": 2,
+   "sinCuentaCts": 0,
+   "noAfectosCts": 3,
+   "total": 4613.0,
+   "filas": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "docidentidad": "90000001",
+     "condicion": "PERSONAL SEDE PRINCIPAL",
+     "fechaIngreso": "2015-03-03",
+     "remuneracionBasica": 3000.0,
+     "asignacionFamiliar": 113.0,
+     "promedioHorasExtra": 0,
+     "sextoGratificacion": 0.0,
+     "remuneracionComputable": 3113.0,
+     "diasComputables": 180,
+     "meses": 6,
+     "dias": 0,
+     "montoCts": 1556.5,
+     "tipobanco": 2,
+     "bancoCts": "BCP",
+     "cuentaCts": "19135436008041",
+     "cuentaFaltante": false,
+     "observacion": "Sin gratificación pagada en el sistema para este semestre",
+     "otrosConceptosFijos": 0.0,
+     "ultimaRemuneracion": 3113.0,
+     "promedioHorasExtraSugerido": 0,
+     "gratificacionSemestre": 0,
+     "cuatroRemuneraciones": 12452.0,
+     "fechaNacimiento": "1985-03-10",
+     "cargo": "CARGO DEMO UNO",
+     "moneda": "SOLES",
+     "montoDolares": 0
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "docidentidad": "90000005",
+     "condicion": "PERSONAL SEDE PRINCIPAL",
+     "fechaIngreso": "2010-02-01",
+     "remuneracionBasica": 6000.0,
+     "asignacionFamiliar": 113.0,
+     "promedioHorasExtra": 0,
+     "sextoGratificacion": 0.0,
+     "remuneracionComputable": 6113.0,
+     "diasComputables": 180,
+     "meses": 6,
+     "dias": 0,
+     "montoCts": 3056.5,
+     "tipobanco": 2,
+     "bancoCts": "BCP",
+     "cuentaCts": "19135436008045",
+     "cuentaFaltante": false,
+     "observacion": "Sin gratificación pagada en el sistema para este semestre",
+     "otrosConceptosFijos": 0.0,
+     "ultimaRemuneracion": 6113.0,
+     "promedioHorasExtraSugerido": 0,
+     "gratificacionSemestre": 0,
+     "cuatroRemuneraciones": 24452.0,
+     "fechaNacimiento": "1982-09-30",
+     "cargo": "CARGO DEMO CINCO",
+     "moneda": "SOLES",
+     "montoDolares": 0
+    }
+   ],
+   "tipoCambio": 0
+  },
+  "GET /api/planilla/proceso?page=0&size=9": {
+   "content": [
+    {
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "periodo": "12/2026",
+     "fechaalta": "2026-12-13T20:41:03.071+00:00",
+     "codusuario": "104",
+     "nombrepc": "CONTABILIDAD",
+     "estado": ""
+    },
+    {
+     "ruc_empresa": "20000000001",
+     "ruc_nombre": "CONGREGACIÓN DE RELIGIOSAS MERCEDARIAS MISIONERAS",
+     "periodo": "11/2026",
+     "fechaalta": "2026-12-13T20:39:50.506+00:00",
+     "codusuario": "104",
+     "nombrepc": "PRUEBA",
+     "estado": "Ok"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 2,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 2,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/planilla/reportes/opciones": {
+   "periodo": "12/2026",
+   "opt": 1,
+   "tp": 1,
+   "numeroplanilla": 1
+  },
+  "GET /api/importacion/planilla/historico": [],
+  "GET /api/importacion/periodo/preparados": [],
+  "GET /api/descuentos/conceptos": [
+   {
+    "posicion": "051",
+    "cuentan": "4031101",
+    "detallen": "SEG.SOCIAL",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": null,
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "052",
+    "cuentan": "4031201",
+    "detallen": "ONP",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0607",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "055",
+    "cuentan": "4031301",
+    "detallen": "TARDANZAS Y FALTAS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0704",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "058",
+    "cuentan": "4191101",
+    "detallen": "DSC.JUDICIAL",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0703",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G05",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "059",
+    "cuentan": "4191101",
+    "detallen": "DESCUENTO TERCEROS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0706",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G05",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "063",
+    "cuentan": "4032101",
+    "detallen": "AFP APORTE",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0608",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "069",
+    "cuentan": "4017101",
+    "detallen": "IMP.5oCATEG",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0605",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "071",
+    "cuentan": "4032102",
+    "detallen": "AFP COMISION",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0601",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "073",
+    "cuentan": "4032103",
+    "detallen": "AFP SEGURO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0606",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G04",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "090",
+    "cuentan": "4191101",
+    "detallen": "ADELANTOS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0701",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G05",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "091",
+    "cuentan": "4191101",
+    "detallen": "PRESTAMOS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0701",
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G05",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   },
+   {
+    "posicion": "225",
+    "cuentan": "4191101",
+    "detallen": "RETENCION JUDICIAL",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": null,
+    "afec_djn": 0,
+    "afec_5ta": false,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G05",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 2,
+     "descripcion": "DESCUENTOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "NO"
+   }
+  ],
+  "GET /api/ingresos-mes/conceptos": [
+   {
+    "posicion": "001",
+    "cuentan": "6211101",
+    "detallen": "REM. BASICA",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "004",
+    "cuentan": "6211101",
+    "detallen": "HORARIO NOCTURNO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "005",
+    "cuentan": "6211101",
+    "detallen": "DIA FERIADO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0107",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "009",
+    "cuentan": "6211101",
+    "detallen": "D.U. 090-96",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": null,
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "010",
+    "cuentan": "6211101",
+    "detallen": "REMUNERACION AL CARGO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "011",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS 25%",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0105",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "012",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS 35%",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0106",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "015",
+    "cuentan": "6211101",
+    "detallen": "HORAS EXTRAS",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "016",
+    "cuentan": "6211102",
+    "detallen": "BONIF.FAMILIAR",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0201",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "018",
+    "cuentan": "6211101",
+    "detallen": "REMUNERACON VACACIONAL",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0118",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "023",
+    "cuentan": "6214101",
+    "detallen": "GRATIFICACIO",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0406",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G02",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "028",
+    "cuentan": "6211101",
+    "detallen": "INCREM 2016 2022",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "029",
+    "cuentan": "6211101",
+    "detallen": "INCREMENTO JUN.2013",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "030",
+    "cuentan": "6211101",
+    "detallen": "INCREMENTO ABR.2016",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   },
+   {
+    "posicion": "244",
+    "cuentan": "6211101",
+    "detallen": "INCREM.MAR.19",
+    "deta_en": null,
+    "afec_dsn": 0,
+    "rubsiafa": null,
+    "rubroSunat": "0122",
+    "afec_djn": 0,
+    "afec_5ta": true,
+    "cuenta_pens": 0,
+    "aplicaNombrados": true,
+    "aplicaContratados": true,
+    "aplicaCusco": true,
+    "clas_gsn": "G01",
+    "cuentac": null,
+    "tipo_pag": {
+     "tipo_pag": 1,
+     "descripcion": "INGRESOS",
+     "hibernateLazyInitializer": {}
+    },
+    "getAfec5taTexto": null,
+    "pensionable": "NO",
+    "afec5taTexto": "SI"
+   }
+  ],
+  "GET /api/deposito-banco/periodos": [
+   "12/2026",
+   "11/2026"
+  ],
+  "GET /api/planilla/proceso/validar?sede=LIMA": {
+   "activos": 5,
+   "sinSueldo": [],
+   "sinCuenta": [
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS"
+    }
+   ],
+   "cuentaInvalida": [],
+   "sinTasasAfp": [],
+   "sinTopes": false,
+   "tardanzaDoble": [],
+   "uitDelAnioAnterior": null
+  },
+  "GET /api/deposito-banco/manual-no-bcp?periodo=12/2026&sede=LIMA": [],
+  "GET /api/deposito-banco/neto-no-positivo?periodo=12/2026&sede=LIMA": [],
+  "GET /api/deposito-banco/preview?periodo=12/2026&sede=LIMA": [
+   {
+    "codigo": "900001",
+    "docidentidad": "90000001",
+    "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+    "codbanco": 1,
+    "banco": "BCP",
+    "numctacredito": "19135436008041",
+    "neto": 2972.57,
+    "montoBanco": 2972.57,
+    "motivoAjuste": "",
+    "ajusteDelMes": false,
+    "abonoFijo": null,
+    "fijoDesde": null
+   },
+   {
+    "codigo": "900002",
+    "docidentidad": "90000002",
+    "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+    "codbanco": 1,
+    "banco": "BCP",
+    "numctacredito": "19135436008042",
+    "neto": 1734.56,
+    "montoBanco": 1734.56,
+    "motivoAjuste": "",
+    "ajusteDelMes": false,
+    "abonoFijo": null,
+    "fijoDesde": null
+   },
+   {
+    "codigo": "900004",
+    "docidentidad": "90000004",
+    "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+    "codbanco": 1,
+    "banco": "BCP",
+    "numctacredito": "19135436008044",
+    "neto": 1288.32,
+    "montoBanco": 1288.32,
+    "motivoAjuste": "",
+    "ajusteDelMes": false,
+    "abonoFijo": null,
+    "fijoDesde": null
+   },
+   {
+    "codigo": "900005",
+    "docidentidad": "90000005",
+    "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+    "codbanco": 1,
+    "banco": "BCP",
+    "numctacredito": "19135436008045",
+    "neto": 4918.15,
+    "montoBanco": 4918.15,
+    "motivoAjuste": "",
+    "ajusteDelMes": false,
+    "abonoFijo": null,
+    "fijoDesde": null
+   }
+  ],
+  "GET /api/planilla/proceso/estado?periodo=12/2026&sede=LIMA": {
+   "tipoPlanilla": "NORMAL",
+   "generada": true,
+   "generadoEn": "2026-12-13T20:41:19.690011Z",
+   "desactualizada": false,
+   "recalculoPendiente": false,
+   "faltanTrabajadores": 0,
+   "motivos": [],
+   "cerrada": false
+  },
+  "GET /api/respaldos": {
+   "habilitado": false,
+   "conservar": 10,
+   "copias": []
+  },
+  "GET /api/documentos/configuracion?anio=2026": {
+   "firmanteNombre": "",
+   "firmanteCargo": "",
+   "anio": 2026,
+   "denominacionAnio": "Año de la Esperanza y el Fortalecimiento de la Democracia",
+   "firmanteDni": ""
+  },
+  "GET /api/parametros/reglas": [
+   {
+    "clave": "BASE_GRATIFICACION_CTS",
+    "titulo": "Base de la gratificación y de la CTS",
+    "pregunta": "Pregunta 1",
+    "descripcion": "Qué conceptos del sueldo fijo entran en la gratificación y en la remuneración computable de la CTS.",
+    "valor": "CONCEPTOS_FIJOS",
+    "valorDeFabrica": "BASICA_Y_ASIGNACION",
+    "opciones": [
+     {
+      "valor": "BASICA_Y_ASIGNACION",
+      "etiqueta": "Solo básica y asignación familiar",
+      "explicacion": "Rubros 001 y 016. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "CONCEPTOS_FIJOS",
+      "etiqueta": "Todos los conceptos fijos",
+      "explicacion": "Básica, asignación familiar, incrementos, horario nocturno y demás conceptos fijos de Sueldos (sin horas extra, feriados ni vacacional). Es lo que hacía el sistema viejo."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "SEXTO_GRATIFICACION_CTS",
+    "titulo": "1/6 de la gratificación en la CTS",
+    "pregunta": "Pregunta 3",
+    "descripcion": "De qué gratificación sale el sexto que suma a la remuneración computable de la CTS.",
+    "valor": "PAGADA_SOLO_017",
+    "valorDeFabrica": "TEORICA",
+    "opciones": [
+     {
+      "valor": "TEORICA",
+      "etiqueta": "La de un semestre completo",
+      "explicacion": "La base de la gratificación entre 6, aunque la persona no haya cobrado la gratificación entera. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "PAGADA",
+      "etiqueta": "La realmente pagada",
+      "explicacion": "La gratificación que se pagó en el semestre de la CTS (017 y su línea de horas extra 015), entre 6. Si esa gratificación no se generó en este sistema, el sexto queda en cero."
+     },
+     {
+      "valor": "PAGADA_SOLO_017",
+      "etiqueta": "La realmente pagada, solo la gratificación",
+      "explicacion": "La gratificación (017) que se pagó en el semestre, entre 6, sin su línea de horas extra (015). Como su cuadro de CTS de noviembre 2026."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (02/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "MAYORES_70_AFP",
+    "titulo": "Quién deja de aportar a AFP u ONP",
+    "pregunta": "Preguntas 4 y 5",
+    "descripcion": "Cómo decide el sistema que a una persona ya no se le descuenta pensión.",
+    "valor": "POR_MARCA",
+    "valorDeFabrica": "POR_EDAD",
+    "opciones": [
+     {
+      "valor": "POR_EDAD",
+      "etiqueta": "Por edad: AFP desde los 70 años",
+      "explicacion": "Automático, por la fecha de nacimiento; solo AFP (la ONP sigue). El seguro AFP deja de cobrarse desde los 65. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "POR_MARCA",
+      "etiqueta": "Por la marca «Ya cobra jubilación» de la ficha",
+      "explicacion": "Solo AFP, solo a quien tenga la marca, sin importar la edad. Es lo que hacía el sistema viejo."
+     },
+     {
+      "valor": "EDAD_65",
+      "etiqueta": "Desde los 65 años: no se descuenta AFP ni ONP",
+      "explicacion": "Desde el día siguiente a cumplir 65, la persona cobra su sueldo sin descuento de pensión. La quinta y EsSalud siguen."
+     },
+     {
+      "valor": "MARCA_O_65",
+      "etiqueta": "Jubiladas o desde los 65: no se descuenta AFP ni ONP",
+      "explicacion": "A quien tenga la marca «Ya cobra jubilación», a cualquier edad, y a todas desde los 65. La quinta y EsSalud siguen."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (01/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "TARDANZA_EN_BASES",
+    "titulo": "Tardanza en la base de AFP, ONP y EsSalud",
+    "pregunta": "Pregunta 7",
+    "descripcion": "Si el descuento por tardanza (055) se resta antes de calcular los aportes.",
+    "valor": "SISTEMA_ANTIGUO",
+    "valorDeFabrica": "NO_RESTAR",
+    "opciones": [
+     {
+      "valor": "NO_RESTAR",
+      "etiqueta": "No se resta",
+      "explicacion": "Los aportes salen del total remunerativo completo. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "SISTEMA_ANTIGUO",
+      "etiqueta": "Como el sistema viejo",
+      "explicacion": "Se resta antes de ONP y EsSalud, pero no antes de la AFP."
+     },
+     {
+      "valor": "RESTAR_EN_TODAS",
+      "etiqueta": "Se resta en todas",
+      "explicacion": "Se resta antes de AFP, ONP y EsSalud. La quinta categoría no cambia."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "HORAS_EXTRA_GRATIFICACION",
+    "titulo": "Horas extra regulares en la gratificación",
+    "pregunta": "Pregunta 8",
+    "descripcion": "Si las horas extra que se repiten en el semestre suben la gratificación.",
+    "valor": "SI",
+    "valorDeFabrica": "NO",
+    "opciones": [
+     {
+      "valor": "NO",
+      "etiqueta": "No se suman",
+      "explicacion": "La gratificación sale solo del sueldo fijo. Es lo que hace hoy el sistema."
+     },
+     {
+      "valor": "SI",
+      "etiqueta": "Se suma su promedio si hubo en 3 meses o más",
+      "explicacion": "Si la persona cobró feriados u horas extra (005, 011, 012 o 015) en al menos 3 meses del semestre, lo cobrado entre 6 va en su propia línea 015 de la gratificación, como el sistema viejo. La CTS sigue usando el promedio que se escribe a mano."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "JORNADA_TARDANZA",
+    "titulo": "Horas de la jornada para la tardanza",
+    "pregunta": "Pregunta 23",
+    "descripcion": "Con cuántas horas por día se calcula cuánto vale un minuto de tardanza.",
+    "valor": "OCHO",
+    "valorDeFabrica": "SIETE",
+    "opciones": [
+     {
+      "valor": "SIETE",
+      "etiqueta": "7 horas",
+      "explicacion": "Como calculaba el sistema viejo. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "OCHO",
+      "etiqueta": "8 horas",
+      "explicacion": "La jornada real. El minuto vale menos, así que la tardanza descuenta un poco menos que en el viejo."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "FALTA_DOMINICAL",
+    "titulo": "Descuento del domingo por falta",
+    "pregunta": "Pregunta 25",
+    "descripcion": "Si una falta, además del día, descuenta parte del domingo. Va junto con la tardanza en el rubro 055.",
+    "valor": "NO",
+    "valorDeFabrica": "NO",
+    "opciones": [
+     {
+      "valor": "NO",
+      "etiqueta": "Solo el día de la falta",
+      "explicacion": "Es lo que hace hoy el sistema."
+     },
+     {
+      "valor": "SEXTO",
+      "etiqueta": "Además, 1/6 del domingo por cada falta",
+      "explicacion": "Sueldo ÷ 30 ÷ 6 por cada falta."
+     },
+     {
+      "valor": "DOMINGO_COMPLETO",
+      "etiqueta": "Además, un domingo entero por cada falta",
+      "explicacion": "Sueldo ÷ 30 por cada falta."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "VACACIONES_COMO_018",
+    "titulo": "Vacaciones separadas en la boleta",
+    "pregunta": "Pregunta 13",
+    "descripcion": "Si los días de vacaciones del mes salen aparte como 018 REM. VACACIONAL. El total a pagar no cambia.",
+    "valor": "SI",
+    "valorDeFabrica": "NO",
+    "opciones": [
+     {
+      "valor": "NO",
+      "etiqueta": "No: todo sale como básica",
+      "explicacion": "Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "SI",
+      "etiqueta": "Sí: separar como 018",
+      "explicacion": "La parte de los días de vacaciones de los conceptos fijos (básica, asignación familiar, incrementos) sale junta como 018 (sueldo ÷ 30 × días). Es lo que hacía el sistema viejo."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "CTS_RESTA_FALTAS",
+    "titulo": "Faltas en la CTS",
+    "pregunta": "Pregunta 43",
+    "descripcion": "Si las faltas restan días al tiempo que se paga de CTS.",
+    "valor": "NO",
+    "valorDeFabrica": "SI",
+    "opciones": [
+     {
+      "valor": "SI",
+      "etiqueta": "Sí, cada falta resta un día",
+      "explicacion": "Es lo que hace hoy el sistema."
+     },
+     {
+      "valor": "NO",
+      "etiqueta": "No resta nada",
+      "explicacion": "La CTS cuenta todo el semestre trabajado aunque haya faltas."
+     }
+    ],
+    "actualizadoPor": "Decisión de la contadora (17/11/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "SEXTO_GRATIFICACION_LIQUIDACION",
+    "titulo": "1/6 de la gratificación en la CTS de la liquidación",
+    "pregunta": "Pregunta 10 (lista del 18/11) y 12 (lista final del 28/11)",
+    "descripcion": "Si la CTS trunca de la liquidación de beneficios suma 1/6 de la gratificación, y de cuál.",
+    "valor": "TEORICA",
+    "valorDeFabrica": "SI",
+    "opciones": [
+     {
+      "valor": "SI",
+      "etiqueta": "Sí, igual que la CTS del semestre",
+      "explicacion": "Suma el sexto con la regla «1/6 de la gratificación en la CTS». Es lo que pide la ley."
+     },
+     {
+      "valor": "TEORICA",
+      "etiqueta": "Sí, el sueldo ÷ 6",
+      "explicacion": "La base de la gratificación entre 6, aunque la CTS del semestre use la gratificación realmente pagada. Como sus liquidaciones de 2026."
+     },
+     {
+      "valor": "NO",
+      "etiqueta": "No se suma",
+      "explicacion": "Como el ejemplo de liquidación de setiembre 2026."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (03/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "PROMEDIO_HORAS_EXTRA_LIQUIDACION",
+    "titulo": "Promedio de horas extra en la liquidación",
+    "pregunta": "Pregunta 4 de las aclaraciones (01/12/2026)",
+    "descripcion": "Si la remuneración de la liquidación suma el promedio de los 6 meses antes del cese (cuando hubo en 3 o más).",
+    "valor": "SI",
+    "valorDeFabrica": "SI",
+    "opciones": [
+     {
+      "valor": "SI",
+      "etiqueta": "Horas extra y feriados trabajados",
+      "explicacion": "011, 012, 015 y el feriado trabajado (005), como en la CTS. Es lo que hace hoy el sistema."
+     },
+     {
+      "valor": "SIN_FERIADOS",
+      "etiqueta": "Solo horas extra",
+      "explicacion": "011, 012 y 015; los feriados trabajados no cuentan."
+     },
+     {
+      "valor": "NO",
+      "etiqueta": "Sin promedio",
+      "explicacion": "Como su liquidación de marzo 2026."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (03/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "DIAS_CESE_EN_LIQUIDACION",
+    "titulo": "Días trabajados del mes del cese",
+    "pregunta": "Pregunta 19 (lista del 18/11)",
+    "descripcion": "Dónde se pagan los días trabajados del mes en que la persona cesa. Se pagan una sola vez.",
+    "valor": "NO",
+    "valorDeFabrica": "NO",
+    "opciones": [
+     {
+      "valor": "NO",
+      "etiqueta": "En la planilla del mes",
+      "explicacion": "La planilla del mes del cese le paga hasta ese día y la liquidación no los repite. Es lo que hace hoy el sistema."
+     },
+     {
+      "valor": "SI",
+      "etiqueta": "En la liquidación",
+      "explicacion": "Como el ejemplo de setiembre 2026: la liquidación paga esos días (con su ONP o AFP) y la planilla de ese mes ya no la incluye."
+     }
+    ],
+    "actualizadoPor": null,
+    "actualizadoEn": null
+   },
+   {
+    "clave": "QUINTA_BONIFICACION_DICIEMBRE",
+    "titulo": "Bonificación del 9 % de diciembre en la quinta",
+    "pregunta": "Pregunta 6 (lista final del 28/11)",
+    "descripcion": "Si la proyección del año de la quinta suma el 9 % de la gratificación de diciembre antes de que se pague.",
+    "valor": "SI",
+    "valorDeFabrica": "SI",
+    "opciones": [
+     {
+      "valor": "SI",
+      "etiqueta": "Sí, todo el año",
+      "explicacion": "La gratificación de diciembre entra a la proyección con su 9 % desde enero. Es lo que hace hoy el sistema nuevo."
+     },
+     {
+      "valor": "NO",
+      "etiqueta": "Hasta julio; después, cuando se paga",
+      "explicacion": "De agosto a noviembre la gratificación de diciembre se proyecta sin su 9 %, que entra en diciembre al pagarse. Es lo que hacía el sistema viejo: así su quinta de octubre 2026 sale igual."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (03/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   },
+   {
+    "clave": "VACACIONES_NO_GOZADAS_INDEMNIZACION",
+    "titulo": "Vacaciones no gozadas vencidas en la liquidación",
+    "pregunta": "Pregunta 13 (lista final del 28/11)",
+    "descripcion": "Si la liquidación suma la indemnización vacacional cuando ya pasó el año para gozar un período.",
+    "valor": "NO",
+    "valorDeFabrica": "NO",
+    "opciones": [
+     {
+      "valor": "NO",
+      "etiqueta": "Un sueldo por cada año no gozado",
+      "explicacion": "Los días pendientes de cada año cumplido se pagan como remuneración vacacional, con su ONP o AFP, como su liquidación de marzo 2026."
+     },
+     {
+      "valor": "SI",
+      "etiqueta": "Además, la indemnización si ya venció",
+      "explicacion": "Si el año para gozarlas ya pasó, se suma la indemnización vacacional (lo mismo otra vez, sin ONP ni AFP), como dice el D. Leg. 713."
+     }
+    ],
+    "actualizadoPor": "Respuesta de la contadora (03/12/2026)",
+    "actualizadoEn": "13/12/2026 15:39"
+   }
+  ],
+  "GET /api/usuarios": [
+   {
+    "id": 9002,
+    "nombre": "AUXILIAR",
+    "apellido": "DEMO",
+    "email": "auxiliar.demo@ejemplo.invalid",
+    "rol": "ADMIN_PLANILLAS",
+    "activa": true,
+    "ustedMismo": false
+   },
+   {
+    "id": 9001,
+    "nombre": "CONTADORA",
+    "apellido": "DEMO",
+    "email": "contadora.demo@ejemplo.invalid",
+    "rol": "ADMIN_PLANILLAS",
+    "activa": true,
+    "ustedMismo": true
+   }
+  ],
+  "GET /api/sueldos/importadas?sede=LIMA": [],
+  "GET /api/dashboard/resumen-economico?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "bruto": 29858.56,
+   "descuentos": 2147.62,
+   "neto": 27710.94,
+   "registros": 10
+  },
+  "GET /api/faltas-tardanzas?page=0&periodo=12/2026&sede=LIMA&size=500": {
+   "content": [
+    {
+     "secuenciafalta": 4,
+     "codigo": "900004",
+     "periodo": "12/2026",
+     "docidentidad": "90000004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "dias": 1,
+     "minutos": 0,
+     "cod_rubr": "055",
+     "fechaalta": "2026-12-13T20:41:19.672+00:00",
+     "codusuario": 104,
+     "nombrepc": "CONTABILIDAD",
+     "observaciones": "Permiso",
+     "fechamod": "2026-12-13T20:41:19.672+00:00",
+     "codusuariomod": 104,
+     "__json": "{\"secuenciafalta\":4,\"codigo\":\"900004\",\"periodo\":\"12/2026\",\"docidentidad\":\"90000004\",\"nombres\":\"APELLIDOG APELLIDOH TRABAJADORA CUATRO\",\"dias\":1,\"minutos\":0,\"cod_rubr\":\"055\",\"fechaalta\":1797194479672,\"codusuario\":104,\"nombrepc\":\"CONTABILIDAD\",\"observaciones\":\"Permiso\",\"fechamod\":1797194479672,\"codusuariomod\":104}"
+    },
+    {
+     "secuenciafalta": 3,
+     "codigo": "900002",
+     "periodo": "12/2026",
+     "docidentidad": "90000002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "dias": 0,
+     "minutos": 45,
+     "cod_rubr": "055",
+     "fechaalta": "2026-12-13T20:41:19.653+00:00",
+     "codusuario": 104,
+     "nombrepc": "CONTABILIDAD",
+     "observaciones": "Memorándum de tardanzas",
+     "fechamod": "2026-12-13T20:41:19.653+00:00",
+     "codusuariomod": 104,
+     "__json": "{\"secuenciafalta\":3,\"codigo\":\"900002\",\"periodo\":\"12/2026\",\"docidentidad\":\"90000002\",\"nombres\":\"APELLIDOC APELLIDOD TRABAJADOR DOS\",\"dias\":0,\"minutos\":45,\"cod_rubr\":\"055\",\"fechaalta\":1797194479653,\"codusuario\":104,\"nombrepc\":\"CONTABILIDAD\",\"observaciones\":\"Memorándum de tardanzas\",\"fechamod\":1797194479653,\"codusuariomod\":104}"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 500,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 2,
+   "totalPages": 1,
+   "last": true,
+   "size": 500,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 2,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/planilla/proceso/validar?periodo=12/2026&sede=LIMA": {
+   "activos": 5,
+   "sinSueldo": [],
+   "sinCuenta": [
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS"
+    }
+   ],
+   "cuentaInvalida": [],
+   "sinTasasAfp": [],
+   "sinTopes": false,
+   "tardanzaDoble": [],
+   "uitDelAnioAnterior": null
+  },
+  "GET /api/periodo/flujo/resumen?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "empresaId": 1,
+   "sede": "LIMA",
+   "aplicaGratificacion": true,
+   "flujos": [
+    {
+     "periodo": "12/2026",
+     "empresaId": 1,
+     "tipoPlanilla": "NORMAL",
+     "sede": "LIMA",
+     "etiqueta": "planilla normal",
+     "estado": "CALCULADO",
+     "recalculoPendiente": false,
+     "actualizadoEn": "2026-12-13T20:41:19.690+00:00",
+     "actualizadoPor": null
+    },
+    {
+     "periodo": "12/2026",
+     "empresaId": 1,
+     "tipoPlanilla": "GRATIFICACION",
+     "sede": "LIMA",
+     "etiqueta": "gratificacion",
+     "estado": "REVISADO",
+     "recalculoPendiente": false,
+     "actualizadoEn": "2026-12-13T20:41:03.603+00:00",
+     "actualizadoPor": "contadora.demo@ejemplo.invalid"
+    }
+   ],
+   "otraSede": {
+    "sede": "CUSCO",
+    "flujos": [
+     {
+      "periodo": "12/2026",
+      "empresaId": 1,
+      "tipoPlanilla": "NORMAL",
+      "sede": "CUSCO",
+      "etiqueta": "planilla normal",
+      "estado": "CALCULADO",
+      "recalculoPendiente": false,
+      "actualizadoEn": "2026-12-13T20:41:03.503+00:00",
+      "actualizadoPor": null
+     },
+     {
+      "periodo": "12/2026",
+      "empresaId": 1,
+      "tipoPlanilla": "GRATIFICACION",
+      "sede": "CUSCO",
+      "etiqueta": "gratificacion",
+      "estado": "CALCULADO",
+      "recalculoPendiente": false,
+      "actualizadoEn": "2026-12-13T20:41:03.566+00:00",
+      "actualizadoPor": null
+     }
+    ]
+   }
+  },
+  "GET /api/planilla/proceso/estado?periodo=12/2026&sede=LIMA&tipo=GRATIFICACION": {
+   "tipoPlanilla": "GRATIFICACION",
+   "generada": true,
+   "generadoEn": "2026-12-13T20:41:03.428968Z",
+   "desactualizada": false,
+   "recalculoPendiente": false,
+   "faltanTrabajadores": 0,
+   "motivos": [],
+   "cerrada": false
+  },
+  "GET /api/periodo/flujo/historial?periodo=12/2026&sede=LIMA": [
+   {
+    "tipo_planilla": "GRATIFICACION",
+    "sede": "LIMA",
+    "estado_anterior": "CALCULADO",
+    "estado_nuevo": "REVISADO",
+    "accion": "REVISAR",
+    "motivo": null,
+    "usuario": "contadora.demo@ejemplo.invalid",
+    "creado_en": "2026-12-13T20:41:03.603+00:00"
+   }
+  ],
+  "GET /api/dashboard/resumen-economico?periodo=11/2026&sede=LIMA": {
+   "periodo": "11/2026",
+   "bruto": 14126.0,
+   "descuentos": 2056.64,
+   "neto": 12069.36,
+   "registros": 5
+  },
+  "GET /api/faltas-tardanzas?page=0&periodo=12/2026&sede=LIMA&size=9": {
+   "content": [
+    {
+     "secuenciafalta": 4,
+     "codigo": "900004",
+     "periodo": "12/2026",
+     "docidentidad": "90000004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "dias": 1,
+     "minutos": 0,
+     "cod_rubr": "055",
+     "fechaalta": "2026-12-13T20:41:19.672+00:00",
+     "codusuario": 104,
+     "nombrepc": "CONTABILIDAD",
+     "observaciones": "Permiso",
+     "fechamod": "2026-12-13T20:41:19.672+00:00",
+     "codusuariomod": 104,
+     "__json": "{\"secuenciafalta\":4,\"codigo\":\"900004\",\"periodo\":\"12/2026\",\"docidentidad\":\"90000004\",\"nombres\":\"APELLIDOG APELLIDOH TRABAJADORA CUATRO\",\"dias\":1,\"minutos\":0,\"cod_rubr\":\"055\",\"fechaalta\":1797194479672,\"codusuario\":104,\"nombrepc\":\"CONTABILIDAD\",\"observaciones\":\"Permiso\",\"fechamod\":1797194479672,\"codusuariomod\":104}"
+    },
+    {
+     "secuenciafalta": 3,
+     "codigo": "900002",
+     "periodo": "12/2026",
+     "docidentidad": "90000002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "dias": 0,
+     "minutos": 45,
+     "cod_rubr": "055",
+     "fechaalta": "2026-12-13T20:41:19.653+00:00",
+     "codusuario": 104,
+     "nombrepc": "CONTABILIDAD",
+     "observaciones": "Memorándum de tardanzas",
+     "fechamod": "2026-12-13T20:41:19.653+00:00",
+     "codusuariomod": 104,
+     "__json": "{\"secuenciafalta\":3,\"codigo\":\"900002\",\"periodo\":\"12/2026\",\"docidentidad\":\"90000002\",\"nombres\":\"APELLIDOC APELLIDOD TRABAJADOR DOS\",\"dias\":0,\"minutos\":45,\"cod_rubr\":\"055\",\"fechaalta\":1797194479653,\"codusuario\":104,\"nombrepc\":\"CONTABILIDAD\",\"observaciones\":\"Memorándum de tardanzas\",\"fechamod\":1797194479653,\"codusuariomod\":104}"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 2,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 2,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/faltas-tardanzas/resumen?periodo=12/2026&sede=LIMA": {
+   "incidencias": 2,
+   "minutos": 45,
+   "dias": 1
+  },
+  "GET /api/vacaciones/detectadas?periodo=12/2026&sede=LIMA": [],
+  "GET /api/horas-extra?periodo=12/2026&sede=LIMA": [
+   {
+    "codigo": "900001",
+    "nombre": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+    "remuneracionFija": 3113.0,
+    "valorHoraAutomatico": 12.9708,
+    "valorHoraManual": null,
+    "valorHora": 12.9708,
+    "horasSimples": 6.0,
+    "horas25": 4.0,
+    "horas35": 2.0,
+    "horasFeriado": 8.0,
+    "detalleFeriado": "8 de diciembre",
+    "observacion": "",
+    "importeSimples": 77.82,
+    "importe25": 64.85,
+    "importe35": 35.02,
+    "importeFeriado": 207.53,
+    "total": 385.22
+   }
+  ],
+  "GET /api/horas-extra/trabajadores?sede=LIMA": [
+   {
+    "codigo": "900001",
+    "nombre": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+    "remuneracionFija": 3113.0,
+    "valorHoraAutomatico": 12.9708
+   },
+   {
+    "codigo": "900002",
+    "nombre": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+    "remuneracionFija": 2000.0,
+    "valorHoraAutomatico": 8.3333
+   },
+   {
+    "codigo": "900004",
+    "nombre": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+    "remuneracionFija": 1500.0,
+    "valorHoraAutomatico": 6.25
+   },
+   {
+    "codigo": "900005",
+    "nombre": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+    "remuneracionFija": 6113.0,
+    "valorHoraAutomatico": 25.4708
+   },
+   {
+    "codigo": "900006",
+    "nombre": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+    "remuneracionFija": 1400.0,
+    "valorHoraAutomatico": 5.8333
+   }
+  ],
+  "GET /api/gratificacion/horas-extra?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "sede": "LIMA",
+   "reglaActiva": true,
+   "meses": [
+    "07/2026",
+    "08/2026",
+    "09/2026",
+    "10/2026",
+    "11/2026",
+    "12/2026"
+   ],
+   "filas": [
+    {
+     "codigo": "900001",
+     "nombre": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "documento": "90000001",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    },
+    {
+     "codigo": "900002",
+     "nombre": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "documento": "90000002",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    },
+    {
+     "codigo": "900004",
+     "nombre": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "documento": "90000004",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    },
+    {
+     "codigo": "900005",
+     "nombre": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "documento": "90000005",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    },
+    {
+     "codigo": "900006",
+     "nombre": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "documento": "90000006",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    }
+   ]
+  },
+  "GET /api/quinta/resumen?periodo=12/2026&sede=LIMA": {
+   "trabajadores": 5,
+   "afectos": 2,
+   "totalRetencionMes": 504.24,
+   "uit": 5500,
+   "noAfectosConRetencion": []
+  },
+  "GET /api/quinta?page=0&periodo=12/2026&sede=LIMA&size=9": {
+   "content": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "docidentidad": "90000001",
+     "remuneracionMensual": 3498.22,
+     "impuestoAnual": 857.56,
+     "retencionMes": 79.63,
+     "afecto": true,
+     "afectoFicha": true
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "docidentidad": "90000002",
+     "remuneracionMensual": 2000.0,
+     "impuestoAnual": 0.0,
+     "retencionMes": 0.0,
+     "afecto": false,
+     "afectoFicha": true
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "docidentidad": "90000004",
+     "remuneracionMensual": 1500.0,
+     "impuestoAnual": 0.0,
+     "retencionMes": 0.0,
+     "afecto": false,
+     "afectoFicha": true
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "docidentidad": "90000005",
+     "remuneracionMensual": 6113.0,
+     "impuestoAnual": 5095.53,
+     "retencionMes": 424.61,
+     "afecto": true,
+     "afectoFicha": true
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "docidentidad": "90000006",
+     "remuneracionMensual": 1400.0,
+     "impuestoAnual": 0.0,
+     "retencionMes": 0.0,
+     "afecto": false,
+     "afectoFicha": true
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/parametros/afp?periodo=12/2026": [
+   {
+    "periodo": "12/2026",
+    "codregimen": 21,
+    "nomregimen": "AFP DEMO UNO",
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.6,
+    "por004": 1.25
+   },
+   {
+    "periodo": "12/2026",
+    "codregimen": 23,
+    "nomregimen": "AFP DEMO DOS",
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.55,
+    "por004": 1.2
+   },
+   {
+    "periodo": "12/2026",
+    "codregimen": 24,
+    "nomregimen": "AFP DEMO TRES",
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.45,
+    "por004": 1.15
+   },
+   {
+    "periodo": "12/2026",
+    "codregimen": 25,
+    "nomregimen": "AFP DEMO CUATRO",
+    "por001": 10.0,
+    "por002": 1.5,
+    "por003": 1.4,
+    "por004": 1.1
+   }
+  ],
+  "GET /api/parametros/topes?periodo=12/2026": {
+   "norden": 2,
+   "periodo": "12/2026",
+   "porssp": 0.0,
+   "porsnp": 13.0,
+   "porfon": 0.0,
+   "empssp": 0.0,
+   "empsnp": 0.0,
+   "empfon": 0.0,
+   "asifam": 123,
+   "asifama": 0,
+   "topind": 0.0,
+   "ipsvida": 0,
+   "uit": 5500.0,
+   "indprc": 0.0,
+   "topemes": 12732.7,
+   "aguinaldo_pen": 0,
+   "aguinaldo_act": 0,
+   "escolaridad": 0,
+   "pcom": 0,
+   "cafae": 0,
+   "inv_docente": 140,
+   "inv_adm": 50,
+   "inv_funcionario": 75,
+   "tope_casessalud": 0,
+   "sueldominimo": 1230
+  },
+  "GET /api/variacion-planilla?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "sede": "Lima",
+   "desde": "2026-11-28",
+   "hasta": "2026-12-27",
+   "titulo": "VARIACIÓN PLANILLA DICIEMBRE 2026",
+   "subtitulo": "(INASISTENCIAS Y TARDANZAS DEL 28 DE NOVIEMBRE AL 27 DE DICIEMBRE 2026)",
+   "descuentos": [],
+   "tardanzas": [
+    {
+     "area": "AREA DEMO UNO",
+     "lineas": [
+      {
+       "nombre": "TRABAJADOR APELLIDOC",
+       "detalle": "45 MINUTOS",
+       "extra": "Memorándum de tardanzas"
+      },
+      {
+       "nombre": "TRABAJADORA APELLIDOG",
+       "detalle": "1 DÍA DE FALTA",
+       "extra": "Permiso"
+      }
+     ]
+    }
+   ],
+   "descansos": [],
+   "vacaciones": [],
+   "feriados": [
+    {
+     "nombre": "TRABAJADORA APELLIDOA",
+     "detalle": "AREA DEMO UNO",
+     "extra": "8 DE DICIEMBRE (8 H) · HORAS EXTRA: 12 H"
+    }
+   ],
+   "firma": {
+    "nombre": "",
+    "cargo": "Ecónoma Provincial"
+   }
+  },
+  "GET /api/descuentos/resumen?periodo=12/2026&sede=LIMA&tipoPlanilla=NORMAL": {
+   "trabajadores": 5,
+   "conDescuentos": 0,
+   "totalDescontado": 0.0
+  },
+  "GET /api/descuentos?page=0&periodo=12/2026&sede=LIMA&size=9&tipoPlanilla=NORMAL": {
+   "content": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "docidentidad": "90000001",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "docidentidad": "90000002",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "docidentidad": "90000004",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "docidentidad": "90000005",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "docidentidad": "90000006",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/ingresos-mes?page=0&periodo=12/2026&sede=LIMA&size=9&tipoPlanilla=NORMAL": {
+   "content": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "docidentidad": "90000001",
+     "total": 385.22,
+     "conceptos": 4,
+     "ultimaActualizacion": "2026-12-13"
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "docidentidad": "90000002",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "docidentidad": "90000004",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "docidentidad": "90000005",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "docidentidad": "90000006",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 5,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 5,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/ingresos-mes/resumen?periodo=12/2026&sede=LIMA&tipoPlanilla=NORMAL": {
+   "trabajadores": 5,
+   "conDescuentos": 1,
+   "totalDescontado": 385.22
+  },
+  "GET /api/importacion/incidencias/estado?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "periodoExiste": true,
+   "estadoFlujo": "CALCULADO",
+   "cerrada": false,
+   "calculada": true,
+   "calculadaEn": "2026-12-13T20:41:19.690011Z"
+  },
+  "GET /api/dashboard/resumen-economico?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "bruto": 3998.17,
+   "descuentos": 249.65,
+   "neto": 3748.52,
+   "registros": 2
+  },
+  "GET /api/faltas-tardanzas?page=0&periodo=12/2026&sede=CUSCO&size=500": {
+   "content": [],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 500,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 0,
+   "totalPages": 0,
+   "last": true,
+   "size": 500,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 0,
+   "first": true,
+   "empty": true
+  },
+  "GET /api/deposito-banco/neto-no-positivo?periodo=12/2026&sede=CUSCO": [],
+  "GET /api/deposito-banco/preview?periodo=12/2026&sede=CUSCO": [],
+  "GET /api/planilla/proceso/estado?periodo=12/2026&sede=CUSCO": {
+   "tipoPlanilla": "NORMAL",
+   "generada": true,
+   "generadoEn": "2026-12-13T20:48:27.006938Z",
+   "desactualizada": false,
+   "recalculoPendiente": false,
+   "faltanTrabajadores": 0,
+   "motivos": [],
+   "cerrada": false
+  },
+  "GET /api/planilla/proceso/validar?periodo=12/2026&sede=CUSCO": {
+   "activos": 1,
+   "sinSueldo": [],
+   "sinCuenta": [],
+   "cuentaInvalida": [],
+   "sinTasasAfp": [],
+   "sinTopes": false,
+   "tardanzaDoble": [],
+   "uitDelAnioAnterior": null
+  },
+  "GET /api/deposito-banco/manual-no-bcp?periodo=12/2026&sede=CUSCO": [
+   {
+    "codigo": "900003",
+    "docidentidad": "90000003",
+    "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+    "codbanco": 2,
+    "banco": "Interbank",
+    "numctacredito": "19135436008043",
+    "neto": 1663.35,
+    "montoBanco": 1663.35,
+    "motivoAjuste": "",
+    "ajusteDelMes": false,
+    "abonoFijo": null,
+    "fijoDesde": null
+   }
+  ],
+  "GET /api/periodo/flujo/historial?periodo=12/2026&sede=CUSCO": [],
+  "GET /api/periodo/flujo/resumen?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "empresaId": 1,
+   "sede": "CUSCO",
+   "aplicaGratificacion": true,
+   "flujos": [
+    {
+     "periodo": "12/2026",
+     "empresaId": 1,
+     "tipoPlanilla": "NORMAL",
+     "sede": "CUSCO",
+     "etiqueta": "planilla normal",
+     "estado": "CALCULADO",
+     "recalculoPendiente": false,
+     "actualizadoEn": "2026-12-13T20:48:27.006+00:00",
+     "actualizadoPor": null
+    },
+    {
+     "periodo": "12/2026",
+     "empresaId": 1,
+     "tipoPlanilla": "GRATIFICACION",
+     "sede": "CUSCO",
+     "etiqueta": "gratificacion",
+     "estado": "CALCULADO",
+     "recalculoPendiente": false,
+     "actualizadoEn": "2026-12-13T20:41:03.566+00:00",
+     "actualizadoPor": null
+    }
+   ],
+   "otraSede": {
+    "sede": "LIMA",
+    "flujos": [
+     {
+      "periodo": "12/2026",
+      "empresaId": 1,
+      "tipoPlanilla": "NORMAL",
+      "sede": "LIMA",
+      "etiqueta": "planilla normal",
+      "estado": "CALCULADO",
+      "recalculoPendiente": false,
+      "actualizadoEn": "2026-12-13T20:41:19.690+00:00",
+      "actualizadoPor": null
+     },
+     {
+      "periodo": "12/2026",
+      "empresaId": 1,
+      "tipoPlanilla": "GRATIFICACION",
+      "sede": "LIMA",
+      "etiqueta": "gratificacion",
+      "estado": "REVISADO",
+      "recalculoPendiente": false,
+      "actualizadoEn": "2026-12-13T20:41:03.603+00:00",
+      "actualizadoPor": "contadora.demo@ejemplo.invalid"
+     }
+    ]
+   }
+  },
+  "GET /api/planilla/proceso/estado?periodo=12/2026&sede=CUSCO&tipo=GRATIFICACION": {
+   "tipoPlanilla": "GRATIFICACION",
+   "generada": true,
+   "generadoEn": "2026-12-13T20:41:03.566214Z",
+   "desactualizada": false,
+   "recalculoPendiente": false,
+   "faltanTrabajadores": 0,
+   "motivos": [],
+   "cerrada": false
+  },
+  "GET /api/dashboard/resumen-economico?periodo=11/2026&sede=CUSCO": {
+   "periodo": "11/2026",
+   "bruto": 1913.0,
+   "descuentos": 249.65,
+   "neto": 1663.35,
+   "registros": 1
+  },
+  "GET /api/dashboard?anio=2026&sede=CUSCO": {
+   "anio": "2026",
+   "totalActivos": 1,
+   "condiciones": [
+    {
+     "condicion": "PERSONAL SEDE CUSCO",
+     "total": 1,
+     "porcentaje": 100.0
+    }
+   ],
+   "meses": [
+    {
+     "periodo": "11/2026",
+     "etiqueta": "Nov 2026",
+     "total": 1
+    },
+    {
+     "periodo": "12/2026",
+     "etiqueta": "Dic 2026",
+     "total": 2
+    }
+   ]
+  },
+  "GET /api/personal/contadores?sede=CUSCO": {
+   "activos": 1,
+   "inactivos": 0
+  },
+  "GET /api/personal?page=0&sede=CUSCO&size=9&vista=activo": {
+   "content": [
+    {
+     "codigo": 900003,
+     "docidentidad": "90000003",
+     "apater": "APELLIDOE",
+     "amater": "APELLIDOF",
+     "nombres": "TRABAJADORA TRES",
+     "estado": "ACTIVO",
+     "fechaingreso": "2012-06-01",
+     "fechacese": "1900-01-01"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/personal?page=0&sede=CUSCO&size=9&vista=inactivo": {
+   "content": [],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 0,
+   "totalPages": 0,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 0,
+   "first": true,
+   "empty": true
+  },
+  "GET /api/sueldos/resumen?sede=CUSCO": {
+   "trabajadores": 1,
+   "totalPlanilla": 1913.0,
+   "porActualizar": 1,
+   "sinSueldo": 0
+  },
+  "GET /api/sueldos?page=0&sede=CUSCO&size=11": {
+   "content": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "docidentidad": "90000003",
+     "total": 1913.0,
+     "conceptos": 2,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 11,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 11,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/faltas-tardanzas/resumen?periodo=12/2026&sede=CUSCO": {
+   "incidencias": 0,
+   "minutos": 0,
+   "dias": 0
+  },
+  "GET /api/faltas-tardanzas?page=0&periodo=12/2026&sede=CUSCO&size=9": {
+   "content": [],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 0,
+   "totalPages": 0,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 0,
+   "first": true,
+   "empty": true
+  },
+  "GET /api/vacaciones/detectadas?periodo=12/2026&sede=CUSCO": [
+   {
+    "codigo": "900003",
+    "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "2026-12-15",
+    "dias_periodo": 15
+   }
+  ],
+  "GET /api/vacaciones/resumen?sede=CUSCO": {
+   "registros": 1,
+   "dias": 15,
+   "trabajadores": 1
+  },
+  "GET /api/vacaciones/personal-lista?page=0&sede=CUSCO&size=9": {
+   "content": [
+    {
+     "codigo": "900003",
+     "docidentidad": "90000003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/vacaciones?page=0&sede=CUSCO&size=9": {
+   "content": [
+    {
+     "id": 1,
+     "codigo": "900003",
+     "docidentidad": "90000003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "fecha_inicio": "2026-12-01",
+     "fecha_fin": "2026-12-15",
+     "dias": 15,
+     "observaciones": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/horas-extra/trabajadores?sede=CUSCO": [
+   {
+    "codigo": "900003",
+    "nombre": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+    "remuneracionFija": 1913.0,
+    "valorHoraAutomatico": 7.9708
+   }
+  ],
+  "GET /api/horas-extra?periodo=12/2026&sede=CUSCO": [],
+  "GET /api/gratificacion/horas-extra?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "sede": "CUSCO",
+   "reglaActiva": true,
+   "meses": [
+    "07/2026",
+    "08/2026",
+    "09/2026",
+    "10/2026",
+    "11/2026",
+    "12/2026"
+   ],
+   "filas": [
+    {
+     "codigo": "900003",
+     "nombre": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "documento": "90000003",
+     "meses": [
+      {
+       "periodo": "07/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "08/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "09/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "10/2026",
+       "importe": 0,
+       "origen": "SIN_PLANILLA"
+      },
+      {
+       "periodo": "11/2026",
+       "importe": 0,
+       "origen": "CALCULADA"
+      },
+      {
+       "periodo": "12/2026",
+       "importe": 0,
+       "origen": "NO_CUENTA"
+      }
+     ],
+     "mesesConImporte": 0,
+     "automatico": 0,
+     "manual": null,
+     "usado": 0
+    }
+   ]
+  },
+  "GET /api/descansos-medicos?anio=2026&sede=CUSCO": [],
+  "GET /api/descansos-medicos/trabajadores?sede=CUSCO": [
+   {
+    "codigo": 900003,
+    "nombre": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+    "baja": false
+   }
+  ],
+  "GET /api/quinta?page=0&periodo=12/2026&sede=CUSCO&size=9": {
+   "content": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "docidentidad": "90000003",
+     "remuneracionMensual": 1913.0,
+     "impuestoAnual": 0.0,
+     "retencionMes": 0.0,
+     "afecto": false,
+     "afectoFicha": true
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/quinta/resumen?periodo=12/2026&sede=CUSCO": {
+   "trabajadores": 1,
+   "afectos": 0,
+   "totalRetencionMes": 0.0,
+   "uit": 5500,
+   "noAfectosConRetencion": []
+  },
+  "GET /api/cts/preview?periodo=11/2026&sede=CUSCO": {
+   "periodo": "11/2026",
+   "semestre": "Mayo 2026 - Octubre 2026",
+   "fechaInicio": "2026-05-01",
+   "fechaFin": "2026-10-31",
+   "fechaDeposito": "2026-11-15",
+   "guardado": false,
+   "trabajadores": 0,
+   "sinCuentaCts": 0,
+   "noAfectosCts": 1,
+   "total": 0.0,
+   "filas": [],
+   "tipoCambio": 0
+  },
+  "GET /api/variacion-planilla?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "sede": "Cusco",
+   "desde": "2026-11-28",
+   "hasta": "2026-12-27",
+   "titulo": "VARIACIÓN PLANILLA DICIEMBRE 2026",
+   "subtitulo": "(INASISTENCIAS Y TARDANZAS DEL 28 DE NOVIEMBRE AL 27 DE DICIEMBRE 2026)",
+   "descuentos": [],
+   "tardanzas": [],
+   "descansos": [],
+   "vacaciones": [
+    {
+     "nombre": "TRABAJADORA APELLIDOE",
+     "detalle": "DEL 01-12-2026 AL 15-12-2026",
+     "extra": ""
+    }
+   ],
+   "feriados": [],
+   "firma": {
+    "nombre": "",
+    "cargo": "Ecónoma Provincial"
+   }
+  },
+  "GET /api/descuentos?page=0&periodo=12/2026&sede=CUSCO&size=9&tipoPlanilla=NORMAL": {
+   "content": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "docidentidad": "90000003",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/descuentos/resumen?periodo=12/2026&sede=CUSCO&tipoPlanilla=NORMAL": {
+   "trabajadores": 1,
+   "conDescuentos": 0,
+   "totalDescontado": 0.0
+  },
+  "GET /api/ingresos-mes/resumen?periodo=12/2026&sede=CUSCO&tipoPlanilla=NORMAL": {
+   "trabajadores": 1,
+   "conDescuentos": 0,
+   "totalDescontado": 0.0
+  },
+  "GET /api/ingresos-mes?page=0&periodo=12/2026&sede=CUSCO&size=9&tipoPlanilla=NORMAL": {
+   "content": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "docidentidad": "90000003",
+     "total": 0.0,
+     "conceptos": 0,
+     "ultimaActualizacion": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 9,
+    "sort": {
+     "empty": true,
+     "unsorted": true,
+     "sorted": false
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true,
+   "size": 9,
+   "number": 0,
+   "sort": {
+    "empty": true,
+    "unsorted": true,
+    "sorted": false
+   },
+   "numberOfElements": 1,
+   "first": true,
+   "empty": false
+  },
+  "GET /api/planilla/proceso/validar?sede=CUSCO": {
+   "activos": 1,
+   "sinSueldo": [],
+   "sinCuenta": [],
+   "cuentaInvalida": [],
+   "sinTasasAfp": [],
+   "sinTopes": false,
+   "tardanzaDoble": [],
+   "uitDelAnioAnterior": null
+  },
+  "GET /api/sueldos/importadas?sede=CUSCO": [],
+  "POST /api/planilla/proceso/previsualizar?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "sede": "LIMA",
+   "tipo": "NORMAL",
+   "titulo": "Planilla normal",
+   "borrador": true,
+   "personalProcesado": 5,
+   "rubrosInsertados": 28,
+   "vacacionesDetectadas": 0,
+   "personas": 5,
+   "totalBruto": 14461.22,
+   "totalDescuento": 2147.62,
+   "totalAporte": 1300.95,
+   "neto": 12313.6,
+   "sinCuenta": 1,
+   "netoNoPositivo": 0,
+   "filas": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "bruto": 3498.22,
+     "descuento": 525.65,
+     "neto": 2972.57,
+     "cuenta": "19135436008041"
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "bruto": 2000.0,
+     "descuento": 265.44,
+     "neto": 1734.56,
+     "cuenta": "19135436008042"
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "bruto": 1450.0,
+     "descuento": 161.68,
+     "neto": 1288.32,
+     "cuenta": "19135436008044"
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "bruto": 6113.0,
+     "descuento": 1194.85,
+     "neto": 4918.15,
+     "cuenta": "19135436008045"
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "bruto": 1400.0,
+     "descuento": 0,
+     "neto": 1400.0,
+     "cuenta": ""
+    }
+   ],
+   "alertas": [
+    "Vista previa en modo borrador: aun no se guardo ni reemplazo la planilla del periodo.",
+    "1 persona(s) no tienen cuenta bancaria; revisa si se pagaran por efectivo."
+   ],
+   "recalculoHistorico": null
+  },
+  "POST /api/planilla/proceso/previsualizar-aguinaldo?periodo=12/2026&sede=LIMA": {
+   "periodo": "12/2026",
+   "sede": "LIMA",
+   "tipo": "GRATIFICACION",
+   "titulo": "Gratificaciones",
+   "borrador": true,
+   "personalProcesado": 5,
+   "rubrosInsertados": 10,
+   "vacacionesDetectadas": 0,
+   "personas": 5,
+   "totalBruto": 15397.34,
+   "totalDescuento": 0,
+   "totalAporte": 0,
+   "neto": 15397.34,
+   "sinCuenta": 1,
+   "netoNoPositivo": 0,
+   "filas": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "bruto": 3393.17,
+     "descuento": 0,
+     "neto": 3393.17,
+     "cuenta": "19135436008041"
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "bruto": 2180.0,
+     "descuento": 0,
+     "neto": 2180.0,
+     "cuenta": "19135436008042"
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "bruto": 1635.0,
+     "descuento": 0,
+     "neto": 1635.0,
+     "cuenta": "19135436008044"
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "bruto": 6663.17,
+     "descuento": 0,
+     "neto": 6663.17,
+     "cuenta": "19135436008045"
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "bruto": 1526.0,
+     "descuento": 0,
+     "neto": 1526.0,
+     "cuenta": ""
+    }
+   ],
+   "alertas": [
+    "Vista previa en modo borrador: aun no se guardo ni reemplazo la planilla del periodo.",
+    "1 persona(s) no tienen cuenta bancaria; revisa si se pagaran por efectivo."
+   ],
+   "recalculoHistorico": null
+  },
+  "POST /api/planilla/proceso/previsualizar?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "sede": "CUSCO",
+   "tipo": "NORMAL",
+   "titulo": "Planilla normal",
+   "borrador": true,
+   "personalProcesado": 1,
+   "rubrosInsertados": 7,
+   "vacacionesDetectadas": 1,
+   "personas": 1,
+   "totalBruto": 1913.0,
+   "totalDescuento": 249.65,
+   "totalAporte": 172.17,
+   "neto": 1663.35,
+   "sinCuenta": 0,
+   "netoNoPositivo": 0,
+   "filas": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "bruto": 1913.0,
+     "descuento": 249.65,
+     "neto": 1663.35,
+     "cuenta": "19135436008043"
+    }
+   ],
+   "alertas": [
+    "Vista previa en modo borrador: aun no se guardo ni reemplazo la planilla del periodo.",
+    "1 vacaciones detectadas para el periodo."
+   ],
+   "recalculoHistorico": null
+  },
+  "POST /api/planilla/proceso/previsualizar-aguinaldo?periodo=12/2026&sede=CUSCO": {
+   "periodo": "12/2026",
+   "sede": "CUSCO",
+   "tipo": "GRATIFICACION",
+   "titulo": "Gratificaciones",
+   "borrador": true,
+   "personalProcesado": 1,
+   "rubrosInsertados": 2,
+   "vacacionesDetectadas": 0,
+   "personas": 1,
+   "totalBruto": 2085.17,
+   "totalDescuento": 0,
+   "totalAporte": 0,
+   "neto": 2085.17,
+   "sinCuenta": 0,
+   "netoNoPositivo": 0,
+   "filas": [
+    {
+     "codigo": "900003",
+     "nombres": "APELLIDOE APELLIDOF TRABAJADORA TRES",
+     "bruto": 2085.17,
+     "descuento": 0,
+     "neto": 2085.17,
+     "cuenta": "19135436008043"
+    }
+   ],
+   "alertas": [
+    "Vista previa en modo borrador: aun no se guardo ni reemplazo la planilla del periodo."
+   ],
+   "recalculoHistorico": null
+  },
+  "GET /api/planilla/comparacion?referencia=11/2026&revision=12/2026&sede=LIMA&tipo=NORMAL": {
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "referencia": {
+    "periodo": "11/2026",
+    "registrado": true,
+    "estado": {
+     "estadoFlujo": "CERRADO",
+     "generada": true,
+     "generadaEn": "2026-12-13T20:41:02.530824Z",
+     "cerrada": true,
+     "recalculoPendiente": false,
+     "desactualizada": false,
+     "motivos": [],
+     "faltanTrabajadores": 0,
+     "hayImportes": true
+    },
+    "tieneResultados": true,
+    "personas": 5,
+    "netoTotal": 12069.36,
+    "huella": "f1bb0a08ab392fadb91fe6a0761ccbc8"
+   },
+   "revision": {
+    "periodo": "12/2026",
+    "registrado": true,
+    "estado": {
+     "estadoFlujo": "CALCULADO",
+     "generada": true,
+     "generadaEn": "2026-12-13T20:41:19.690011Z",
+     "cerrada": false,
+     "recalculoPendiente": false,
+     "desactualizada": false,
+     "motivos": [],
+     "faltanTrabajadores": 0,
+     "hayImportes": true
+    },
+    "tieneResultados": true,
+    "personas": 5,
+    "netoTotal": 12313.6,
+    "huella": "6c209b9e78fd670525ca8288953a9142"
+   },
+   "comparable": true,
+   "resumen": {
+    "netoReferencia": 12069.36,
+    "netoRevision": 12313.6,
+    "diferenciaNeto": 244.24,
+    "presentesEnAmbos": 5,
+    "suben": 2,
+    "bajan": 2,
+    "mismoNeto": 1,
+    "mismoNetoConceptosDistintos": 0,
+    "diferenciaPresentes": 244.24,
+    "soloRevision": 0,
+    "netoSoloRevision": 0,
+    "soloReferencia": 0,
+    "netoSoloReferencia": 0,
+    "variasBoletas": 0,
+    "cuadra": true,
+    "conDiscrepancias": 0
+   },
+   "personas": [
+    {
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "area": "AREA DEMO UNO",
+     "estado": "SUBE",
+     "netoReferencia": 2678.48,
+     "netoRevision": 2972.57,
+     "diferencia": 294.09,
+     "aporteAlTotal": 294.09,
+     "conceptosCambiados": 9,
+     "discrepancia": false
+    },
+    {
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "area": "AREA DEMO UNO",
+     "estado": "BAJA",
+     "netoReferencia": 1332.75,
+     "netoRevision": 1288.32,
+     "diferencia": -44.43,
+     "aporteAlTotal": -44.43,
+     "conceptosCambiados": 4,
+     "discrepancia": false
+    },
+    {
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "area": "AREA DEMO UNO",
+     "estado": "BAJA",
+     "netoReferencia": 1740.0,
+     "netoRevision": 1734.56,
+     "diferencia": -5.44,
+     "aporteAlTotal": -5.44,
+     "conceptosCambiados": 3,
+     "discrepancia": false
+    },
+    {
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "area": "AREA DEMO UNO",
+     "estado": "SUBE",
+     "netoReferencia": 4918.13,
+     "netoRevision": 4918.15,
+     "diferencia": 0.02,
+     "aporteAlTotal": 0.02,
+     "conceptosCambiados": 1,
+     "discrepancia": false
+    },
+    {
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "area": "AREA DEMO UNO",
+     "estado": "MISMO_NETO",
+     "netoReferencia": 1400.0,
+     "netoRevision": 1400.0,
+     "diferencia": 0.0,
+     "aporteAlTotal": 0.0,
+     "conceptosCambiados": 0,
+     "discrepancia": false
+    }
+   ]
+  },
+  "GET /api/planilla/composicion?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "trabajadores": [
+    {
+     "secuencia": 13,
+     "codigo": "900001",
+     "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+     "area": "AREA DEMO UNO"
+    },
+    {
+     "secuencia": 14,
+     "codigo": "900002",
+     "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+     "area": "AREA DEMO UNO"
+    },
+    {
+     "secuencia": 15,
+     "codigo": "900004",
+     "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+     "area": "AREA DEMO UNO"
+    },
+    {
+     "secuencia": 16,
+     "codigo": "900005",
+     "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+     "area": "AREA DEMO UNO"
+    },
+    {
+     "secuencia": 17,
+     "codigo": "900006",
+     "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+     "area": "AREA DEMO UNO"
+    }
+   ]
+  },
+  "GET /api/planilla/composicion/13?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "secuencia": 13,
+   "codigo": "900001",
+   "nombres": "APELLIDOA APELLIDOB TRABAJADORA UNO",
+   "documentoParcial": "•••001",
+   "area": "AREA DEMO UNO",
+   "regimenPensionario": "AFP DEMO UNO",
+   "diasRegistrados": 30,
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "ingresos": 3498.22,
+   "descuentos": 525.65,
+   "neto": 2972.57,
+   "aportesEmpleador": 314.84,
+   "ingresosSegunConceptos": 3498.22,
+   "descuentosSegunConceptos": 525.65,
+   "aportesSegunConceptos": 314.84,
+   "netoSegunConceptos": 2972.57,
+   "cuadra": true,
+   "conceptos": [
+    {
+     "codigo": "001",
+     "descripcion": "REM. BASICA",
+     "grupo": "INGRESO",
+     "importe": 3000.0
+    },
+    {
+     "codigo": "005",
+     "descripcion": "DIA FERIADO",
+     "grupo": "INGRESO",
+     "importe": 207.53
+    },
+    {
+     "codigo": "011",
+     "descripcion": "HORAS EXTRAS 25%",
+     "grupo": "INGRESO",
+     "importe": 64.85
+    },
+    {
+     "codigo": "012",
+     "descripcion": "HORAS EXTRAS 35%",
+     "grupo": "INGRESO",
+     "importe": 35.02
+    },
+    {
+     "codigo": "015",
+     "descripcion": "HORAS EXTRAS",
+     "grupo": "INGRESO",
+     "importe": 77.82
+    },
+    {
+     "codigo": "016",
+     "descripcion": "BONIF.FAMILIAR",
+     "grupo": "INGRESO",
+     "importe": 113.0
+    },
+    {
+     "codigo": "063",
+     "descripcion": "AFP APORTE",
+     "grupo": "DESCUENTO",
+     "importe": 349.82
+    },
+    {
+     "codigo": "069",
+     "descripcion": "IMP.5oCATEG",
+     "grupo": "DESCUENTO",
+     "importe": 79.63
+    },
+    {
+     "codigo": "071",
+     "descripcion": "AFP COMISION",
+     "grupo": "DESCUENTO",
+     "importe": 43.73
+    },
+    {
+     "codigo": "073",
+     "descripcion": "AFP SEGURO",
+     "grupo": "DESCUENTO",
+     "importe": 52.47
+    },
+    {
+     "codigo": "031",
+     "descripcion": "ESSALUD",
+     "grupo": "APORTE_EMPLEADOR",
+     "importe": 314.84
+    }
+   ],
+   "diferencias": []
+  },
+  "GET /api/planilla/composicion/14?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "secuencia": 14,
+   "codigo": "900002",
+   "nombres": "APELLIDOC APELLIDOD TRABAJADOR DOS",
+   "documentoParcial": "•••002",
+   "area": "AREA DEMO UNO",
+   "regimenPensionario": "SNP - ONP",
+   "diasRegistrados": 30,
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "ingresos": 2000.0,
+   "descuentos": 265.44,
+   "neto": 1734.56,
+   "aportesEmpleador": 179.44,
+   "ingresosSegunConceptos": 2000.0,
+   "descuentosSegunConceptos": 265.44,
+   "aportesSegunConceptos": 179.44,
+   "netoSegunConceptos": 1734.56,
+   "cuadra": true,
+   "conceptos": [
+    {
+     "codigo": "001",
+     "descripcion": "REM. BASICA",
+     "grupo": "INGRESO",
+     "importe": 2000.0
+    },
+    {
+     "codigo": "052",
+     "descripcion": "ONP",
+     "grupo": "DESCUENTO",
+     "importe": 259.19
+    },
+    {
+     "codigo": "055",
+     "descripcion": "TARDANZAS Y FALTAS",
+     "grupo": "DESCUENTO",
+     "importe": 6.25
+    },
+    {
+     "codigo": "031",
+     "descripcion": "ESSALUD",
+     "grupo": "APORTE_EMPLEADOR",
+     "importe": 179.44
+    }
+   ],
+   "diferencias": []
+  },
+  "GET /api/planilla/composicion/15?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "secuencia": 15,
+   "codigo": "900004",
+   "nombres": "APELLIDOG APELLIDOH TRABAJADORA CUATRO",
+   "documentoParcial": "•••004",
+   "area": "AREA DEMO UNO",
+   "regimenPensionario": "AFP DEMO TRES",
+   "diasRegistrados": 29,
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "ingresos": 1450.0,
+   "descuentos": 161.68,
+   "neto": 1288.32,
+   "aportesEmpleador": 130.5,
+   "ingresosSegunConceptos": 1450.0,
+   "descuentosSegunConceptos": 161.68,
+   "aportesSegunConceptos": 130.5,
+   "netoSegunConceptos": 1288.32,
+   "cuadra": true,
+   "conceptos": [
+    {
+     "codigo": "001",
+     "descripcion": "REM. BASICA",
+     "grupo": "INGRESO",
+     "importe": 1450.0
+    },
+    {
+     "codigo": "063",
+     "descripcion": "AFP APORTE",
+     "grupo": "DESCUENTO",
+     "importe": 145.0
+    },
+    {
+     "codigo": "071",
+     "descripcion": "AFP COMISION",
+     "grupo": "DESCUENTO",
+     "importe": 16.68
+    },
+    {
+     "codigo": "031",
+     "descripcion": "ESSALUD",
+     "grupo": "APORTE_EMPLEADOR",
+     "importe": 130.5
+    }
+   ],
+   "diferencias": []
+  },
+  "GET /api/planilla/composicion/16?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "secuencia": 16,
+   "codigo": "900005",
+   "nombres": "APELLIDOI APELLIDOJ TRABAJADOR CINCO",
+   "documentoParcial": "•••005",
+   "area": "AREA DEMO UNO",
+   "regimenPensionario": "AFP DEMO CUATRO",
+   "diasRegistrados": 30,
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "ingresos": 6113.0,
+   "descuentos": 1194.85,
+   "neto": 4918.15,
+   "aportesEmpleador": 550.17,
+   "ingresosSegunConceptos": 6113.0,
+   "descuentosSegunConceptos": 1194.85,
+   "aportesSegunConceptos": 550.17,
+   "netoSegunConceptos": 4918.15,
+   "cuadra": true,
+   "conceptos": [
+    {
+     "codigo": "001",
+     "descripcion": "REM. BASICA",
+     "grupo": "INGRESO",
+     "importe": 6000.0
+    },
+    {
+     "codigo": "016",
+     "descripcion": "BONIF.FAMILIAR",
+     "grupo": "INGRESO",
+     "importe": 113.0
+    },
+    {
+     "codigo": "063",
+     "descripcion": "AFP APORTE",
+     "grupo": "DESCUENTO",
+     "importe": 611.3
+    },
+    {
+     "codigo": "069",
+     "descripcion": "IMP.5oCATEG",
+     "grupo": "DESCUENTO",
+     "importe": 424.61
+    },
+    {
+     "codigo": "071",
+     "descripcion": "AFP COMISION",
+     "grupo": "DESCUENTO",
+     "importe": 67.24
+    },
+    {
+     "codigo": "073",
+     "descripcion": "AFP SEGURO",
+     "grupo": "DESCUENTO",
+     "importe": 91.7
+    },
+    {
+     "codigo": "031",
+     "descripcion": "ESSALUD",
+     "grupo": "APORTE_EMPLEADOR",
+     "importe": 550.17
+    }
+   ],
+   "diferencias": []
+  },
+  "GET /api/planilla/composicion/17?periodo=12/2026&sede=LIMA&tipo=NORMAL": {
+   "periodo": "12/2026",
+   "tipoPlanilla": "NORMAL",
+   "sede": "LIMA",
+   "institucion": "Congregación Mercedarias Misioneras",
+   "secuencia": 17,
+   "codigo": "900006",
+   "nombres": "APELLIDOK APELLIDOL TRABAJADORA SEIS",
+   "documentoParcial": "•••006",
+   "area": "AREA DEMO UNO",
+   "regimenPensionario": "SIN REGIMEN PENSIONARIO",
+   "diasRegistrados": 30,
+   "estado": {
+    "estadoFlujo": "CALCULADO",
+    "generada": true,
+    "generadaEn": "2026-12-13T20:41:19.690011Z",
+    "cerrada": false,
+    "recalculoPendiente": false,
+    "desactualizada": false,
+    "motivos": [],
+    "faltanTrabajadores": 0,
+    "hayImportes": true
+   },
+   "ingresos": 1400.0,
+   "descuentos": 0,
+   "neto": 1400.0,
+   "aportesEmpleador": 126.0,
+   "ingresosSegunConceptos": 1400.0,
+   "descuentosSegunConceptos": 0,
+   "aportesSegunConceptos": 126.0,
+   "netoSegunConceptos": 1400.0,
+   "cuadra": true,
+   "conceptos": [
+    {
+     "codigo": "001",
+     "descripcion": "REM. BASICA",
+     "grupo": "INGRESO",
+     "importe": 1400.0
+    },
+    {
+     "codigo": "031",
+     "descripcion": "ESSALUD",
+     "grupo": "APORTE_EMPLEADOR",
+     "importe": 126.0
+    }
+   ],
+   "diferencias": []
+  }
+ }
+}

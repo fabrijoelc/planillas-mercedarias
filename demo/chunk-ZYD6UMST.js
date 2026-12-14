@@ -1,0 +1,1 @@
+import{M as a,da as t,nc as n}from"./chunk-BW56PD6S.js";var i=class o{enVuelo=t(0);cargando=n(()=>this.enVuelo()>0);iniciar(){this.enVuelo.update(e=>e+1)}terminar(){this.enVuelo.update(e=>Math.max(0,e-1))}static \u0275fac=function(r){return new(r||o)};static \u0275prov=a({token:o,factory:o.\u0275fac,providedIn:"root"})};export{i as a};
